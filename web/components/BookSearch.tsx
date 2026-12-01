@@ -185,11 +185,7 @@ export function BookSearch({ bookCount }: Props) {
           >
             ×
           </button>
-        ) : (
-          <kbd className={styles.kbd} aria-hidden>
-            /
-          </kbd>
-        )}
+        ) : null}
       </form>
 
       {showPanel ? (
