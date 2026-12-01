@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BookSearch } from "./BookSearch";
 import styles from "./Hero.module.css";
 
 type HeroProps = {
@@ -16,9 +17,10 @@ export function Hero({ bookCount, languageCount }: HeroProps) {
         </h1>
         <p className={styles.sub}>
           {bookCount}+ curated books, beginner to advanced — Python, JavaScript,
-          Java, C++, Rust, Go, and more. Pick a language shelf to search and
-          filter its books.
+          Java, C++, Rust, Go, and more. Search any book below, or pick a
+          language shelf to browse.
         </p>
+        <BookSearch bookCount={bookCount} />
         <div className={styles.actions}>
           <a className={styles.primary} href="#languages">
             Choose a language
