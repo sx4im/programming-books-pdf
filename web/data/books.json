@@ -47,7 +47,7 @@
     "category": "beginner",
     "edition": "3rd Edition",
     "driveUrl": "https://drive.google.com/file/d/1-_8Zcoh2K9iIY2yQ_kcnuXw5d187wk8b/view?usp=sharing",
-    "coverImage": "https://m.media-amazon.com/images/P/1492051365.01.L.jpg"
+    "coverImage": "https://m.media-amazon.com/images/P/1098174402.01.L.jpg"
   },
   {
     "id": "python-head-first-python",
@@ -165,9 +165,9 @@
     "author": "Steven F. Lott, Dusty Phillips",
     "language": "python",
     "category": "intermediate",
-    "edition": "4th Edition",
-    "driveUrl": "https://www.amazon.com/dp/1801077266",
-    "coverImage": "https://m.media-amazon.com/images/P/1801077266.01.L.jpg"
+    "edition": "5th Edition",
+    "driveUrl": "https://www.amazon.com/dp/1836642598",
+    "coverImage": "https://m.media-amazon.com/images/P/1836642598.01.L.jpg"
   },
   {
     "id": "python-clean-code-in-python",
@@ -185,9 +185,9 @@
     "author": "Micha Gorelick, Ian Ozsvald",
     "language": "python",
     "category": "advanced",
-    "edition": "2nd Edition",
-    "driveUrl": "https://www.oreilly.com/library/view/high-performance-python/9781492055013/",
-    "coverImage": "https://covers.openlibrary.org/b/id/8511886-L.jpg"
+    "edition": "3rd Edition",
+    "driveUrl": "https://www.oreilly.com/library/view/high-performance-python/9781098165956/",
+    "coverImage": "https://m.media-amazon.com/images/P/1098165969.01.L.jpg"
   },
   {
     "id": "python-expert-python-programming",
@@ -630,14 +630,14 @@
     "coverImage": "https://m.media-amazon.com/images/P/0262035618.01.L.jpg"
   },
   {
-    "id": "python-practical-statistics-for-data-scientists",
-    "title": "Practical Statistics for Data Scientists",
+    "id": "python-ai-assisted-statistics-for-data-scientists",
+    "title": "AI-Assisted Statistics for Data Scientists",
     "author": "Peter Bruce, Andrew Bruce, Peter Gedeck",
     "language": "python",
     "category": "specialized",
-    "edition": "2nd Edition",
-    "driveUrl": "https://www.amazon.com/dp/149207294X",
-    "coverImage": "https://m.media-amazon.com/images/P/149207294X.01.L.jpg"
+    "edition": "3rd Edition",
+    "driveUrl": "https://www.oreilly.com/library/view/practical-statistics-for/0642572242435/",
+    "coverImage": "https://books.google.com/books/content?vid=ISBN9798341666283&printsec=frontcover&img=1&zoom=3"
   },
   {
     "id": "python-grokking-deep-learning",
@@ -705,9 +705,9 @@
     "author": "Mark Lutz",
     "language": "python",
     "category": "references",
-    "edition": "5th Edition",
+    "edition": "6th Edition",
     "driveUrl": "https://drive.google.com/file/d/1rIJ6NyKuTAM9hgGC2HDoMKaxBVIcAWt-/view?usp=sharing",
-    "coverImage": "https://images.booksense.com/images/739/355/9781449355739.jpg"
+    "coverImage": "https://m.media-amazon.com/images/P/1098171306.01.L.jpg"
   },
   {
     "id": "python-artificial-intelligence-a-modern-approach",

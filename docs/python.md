@@ -39,14 +39,14 @@ Once you know the basics, these books will help you write more effective, idioma
 - **Python Cookbook** (*3rd Edition*)
 - **Python Distilled** (*Latest Edition*)
 - **Python Tricks: A Buffet of Awesome Features** (*Latest Edition*)
-- **Python Object-Oriented Programming** (*4th Edition*)
+- **Python Object-Oriented Programming** (*5th Edition*)
 
 ## For Advanced Programmers
 
 Dive deep into Python's features, concurrency, and learn to design robust, large-scale applications.
 
 - **Clean Code in Python** (*2nd Edition*)
-- **High Performance Python** (*2nd Edition*)
+- **High Performance Python** (*3rd Edition*)
 - **Expert Python Programming** (*4th Edition*)
 - **Fluent Python** (*2nd Edition*)
 - **Serious Python: Black-Belt Advice on Deployment, Scalability, Testing, and More**
@@ -96,7 +96,7 @@ Focus on applying Python to a specific professional domain like Data Science, Cy
 - **Data Science from Scratch** (*2nd Edition*)
 - **Hands-On Large Language Models** (*1st Edition*)
 - **Deep Learning** (*1st Edition*)
-- **Practical Statistics for Data Scientists** (*2nd Edition*)
+- **AI-Assisted Statistics for Data Scientists** (*3rd Edition*)
 - **Grokking Deep Learning** (*1st Edition*)
 - **Elements of Programming Interviews in Python** (*1st Edition*)
 
@@ -108,7 +108,7 @@ These massive, detailed guides are best used as companions throughout your learn
 - **Python Testing with pytest** (*2nd Edition*)
 - **Beyond the Basic Stuff with Python** (*First & only edition*)
 - **The Python 3 Standard Library by Example** (*First & only edition*)
-- **Learning Python** (*5th Edition*)
+- **Learning Python** (*6th Edition*)
 - **Artificial Intelligence: A Modern Approach** (*4th Edition*)
 
 ---
