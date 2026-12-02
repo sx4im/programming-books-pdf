@@ -637,7 +637,7 @@
     "category": "specialized",
     "edition": "3rd Edition",
     "driveUrl": "https://www.oreilly.com/library/view/practical-statistics-for/0642572242435/",
-    "coverImage": "https://books.google.com/books/content?vid=ISBN9798341666283&printsec=frontcover&img=1&zoom=3"
+    "coverImage": "/covers/ai-assisted-statistics-for-data-scientists.png"
   },
   {
     "id": "python-grokking-deep-learning",
