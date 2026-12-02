@@ -8,11 +8,11 @@ const siteUrl = "https://freecodebooks.vercel.app";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Programming Books — 32 Languages, Beginner to Advanced",
+    default: "Programming Books | 32 Languages, Beginner to Advanced",
     template: "%s · Programming Books",
   },
   description:
-    "Browse 700+ curated programming books for Python, JavaScript, Java, Rust, Go, and more. Search by title, filter by skill level, and read on the live library.",
+    "Browse 700+ programming books for Python, JavaScript, Java, Rust, Go, and more. Search by title or author, filter by level, and read online.",
   keywords: [
     "programming books",
     "programming ebooks",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: siteUrl,
-    title: "Programming Books — 32 Languages, Beginner to Advanced",
+    title: "Programming Books | 32 Languages, Beginner to Advanced",
     description:
       "Searchable library of programming books by language and skill level. Python, JavaScript, Java, Rust, Go, and more.",
     siteName: "Programming Books",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
         url: "/og.png",
         width: 1200,
         height: 630,
-        alt: "Programming Books — 700+ curated titles across 32 languages",
+        alt: "Programming Books: 700+ titles across 32 languages",
       },
     ],
   },
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Programming Books",
     description:
-      "Curated programming books for 32 languages — beginner to advanced.",
+      "Programming books across 32 languages, from beginner to advanced.",
     images: ["/og.png"],
   },
   alternates: {
@@ -68,7 +68,7 @@ const jsonLd = {
       url: siteUrl,
       name: "Programming Books",
       description:
-        "Curated programming books for 32 languages with a searchable web library.",
+        "Programming books for 32 languages with a searchable web library.",
       publisher: { "@id": `${siteUrl}/#organization` },
     },
     {

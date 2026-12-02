@@ -27,6 +27,10 @@
   --control-h: 40px;
   --font-sans: var(--font-geist-sans), Inter, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+  --site-bg-gradient:
+    radial-gradient(900px 460px at 82% -10%, rgba(37, 99, 235, 0.085), transparent 65%),
+    radial-gradient(760px 420px at 14% 0%, rgba(99, 102, 241, 0.06), transparent 60%),
+    linear-gradient(180deg, #f8faff 0%, var(--canvas) 480px);
 }
 
 [data-theme="dark"] {
@@ -45,6 +49,10 @@
   --shadow-border: 0 0 0 1px rgba(255, 255, 255, 0.08);
   --shadow-sm: var(--shadow-border), 0 1px 2px rgba(0, 0, 0, 0.4);
   --shadow-md: var(--shadow-border), 0 4px 12px rgba(0, 0, 0, 0.5);
+  --site-bg-gradient:
+    radial-gradient(920px 500px at 82% -12%, rgba(37, 99, 235, 0.2), transparent 66%),
+    radial-gradient(760px 440px at 12% -4%, rgba(79, 70, 229, 0.12), transparent 62%),
+    linear-gradient(180deg, #060913 0%, var(--canvas) 520px);
 }
 
 *,
@@ -55,6 +63,7 @@
 
 html {
   scroll-behavior: smooth;
+  background: var(--canvas);
 }
 
 html,
@@ -62,12 +71,17 @@ body {
   margin: 0;
   padding: 0;
   min-height: 100%;
-  background: var(--canvas);
   color: var(--ink);
   font-family: var(--font-sans);
   font-size: 16px;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-color: var(--canvas);
+  background-image: var(--site-bg-gradient);
+  background-repeat: no-repeat;
 }
 
 a {

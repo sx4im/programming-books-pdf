@@ -10,21 +10,21 @@ const siteUrl = "https://freecodebooks.vercel.app";
 
 type Params = { params: Promise<{ lang: string }> };
 
-export const dynamicParams = false;
+export const revalidate = 300;
 
 export function generateStaticParams() {
   return LANGUAGES.map((lang) => ({ lang: lang.id }));
 }
 
-function shelf(id: string) {
+async function shelf(id: string) {
   const language = LANGUAGES.find((l) => l.id === id);
   if (!language) return null;
-  const books = getAllBooks().filter((b) => b.language === id);
+  const books = (await getAllBooks()).filter((b) => b.language === id);
   return { language, books };
 }
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
-  const data = shelf((await params).lang);
+  const data = await shelf((await params).lang);
   if (!data) return {};
   const { language, books } = data;
   const famous = books
@@ -32,8 +32,8 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     .slice(0, 3)
     .map((b) => b.title.split(":")[0])
     .join(", ");
-  const title = `${language.label} Programming Books — ${books.length} Best Books, Beginner to Advanced`;
-  const description = `${books.length} curated ${language.label} books (${language.blurb}): ${famous} and more. Filter by skill level, search by title or author, and read on Programming Books.`;
+  const title = `${language.label} Programming Books (${books.length} Books, Beginner to Advanced)`;
+  const description = `${books.length} ${language.label} books (${language.blurb}): ${famous} and more. Filter by skill level, search by title or author, and read on Programming Books.`;
   const url = `${siteUrl}/library/${language.id}`;
   return {
     title: { absolute: title },
@@ -45,7 +45,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 }
 
 export default async function LanguageLibraryRoute({ params }: Params) {
-  const data = shelf((await params).lang);
+  const data = await shelf((await params).lang);
   if (!data) notFound();
   const { language, books } = data;
   const url = `${siteUrl}/library/${language.id}`;

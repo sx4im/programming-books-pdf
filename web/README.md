@@ -66,3 +66,25 @@ enter your GitHub username, and the server checks the stargazer list.
 - Unlock is **per page visit**: a refresh clears access and asks for the username again.
 - A short-lived **httpOnly** cookie is set only so `/api/books/[id]/read` can redirect after verify.
 - Inspecting the page or forging a client flag cannot reveal book links.
+
+## Admin catalog (/admin)
+
+`/admin` is a hidden panel for adding, editing, and removing books in `web/data/books.json`. It is not linked from navigation, `robots.txt`, or the sitemap.
+
+### Generate a password hash
+
+```bash
+cd web
+node scripts/hash-admin-password.mjs
+```
+
+### Vercel environment variables
+
+Set these in Vercel Project Settings -> Environment Variables (Production and Preview):
+
+- `ADMIN_USERNAME`: admin login username
+- `ADMIN_PASSWORD_HASH`: output from `node scripts/hash-admin-password.mjs` (`scrypt$<saltHex>$<hashHex>`). You can set `ADMIN_PASSWORD` instead as a plain string fallback if you store it encrypted in Vercel.
+- `ADMIN_SESSION_SECRET`: random string of at least 32 characters (falls back to `STAR_GATE_SECRET` if unset)
+- `GITHUB_ADMIN_TOKEN`: fine-grained GitHub PAT with **Contents: Read and write** on `sx4im/programming-books-pdf`. Without this token on Vercel, `/admin` opens in read-only mode and rejects edits.
+
+Optional overrides when working on a fork or branch: `GITHUB_REPO_OWNER`, `GITHUB_REPO_NAME`, `GITHUB_REPO_BRANCH`, and `GITHUB_BOOKS_PATH`. Outside Vercel, `/admin` reads and writes `web/data/books.json` on disk automatically (`ADMIN_STORAGE=local` also forces local file mode).

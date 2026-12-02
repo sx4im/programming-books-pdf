@@ -27,7 +27,7 @@ export async function GET(_req: Request, { params }: Params) {
     );
   }
 
-  const book = getBookById(id);
+  const book = await getBookById(id);
   if (!book) {
     return NextResponse.json(
       { ok: false, error: "Book not found." },

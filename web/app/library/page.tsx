@@ -5,8 +5,10 @@ import { TopNav } from "../../components/TopNav";
 import { LanguageShelf } from "../../components/LanguageShelf";
 import { SiteFooter } from "../../components/SiteFooter";
 
+export const revalidate = 300;
+
 export const metadata = {
-  title: "Library — Programming Books by Language",
+  title: "Library | Programming Books by Language",
   description:
     "Browse 700+ programming books across 32 languages by skill level. Python, JavaScript, Java, C#, C++, Rust, Go, and more.",
   alternates: {
@@ -29,7 +31,7 @@ export default async function LibraryRoute({ searchParams }: Props) {
   }
 
   const counts: Record<string, number> = {};
-  for (const book of getAllBooks()) {
+  for (const book of await getAllBooks()) {
     counts[book.language] = (counts[book.language] ?? 0) + 1;
   }
 

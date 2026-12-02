@@ -2,10 +2,11 @@ import { getAllBooks } from "../../lib/books-server";
 import { coverSrcForBook } from "../../lib/covers";
 import type { SearchEntry } from "../../lib/search";
 
-export const dynamic = "force-static";
+export const revalidate = 300;
 
-export function GET() {
-  const entries: SearchEntry[] = getAllBooks().map((book) => ({
+export async function GET() {
+  const books = await getAllBooks();
+  const entries: SearchEntry[] = books.map((book) => ({
     id: book.id,
     title: book.title,
     author: book.author,
@@ -14,6 +15,8 @@ export function GET() {
     cover: coverSrcForBook(book),
   }));
   return Response.json(entries, {
-    headers: { "Cache-Control": "public, max-age=3600, stale-while-revalidate=86400" },
+    headers: {
+      "Cache-Control": "public, max-age=60, s-maxage=300, stale-while-revalidate=3600",
+    },
   });
 }

@@ -254,7 +254,7 @@ export function BookSearch({ bookCount }: Props) {
               </ul>
               <p className={styles.footer}>
                 {total > hits.length
-                  ? `Top ${hits.length} of ${total} matches — keep typing to narrow down`
+                  ? `Showing ${hits.length} of ${total} matches. Keep typing to narrow it down.`
                   : `${total} ${total === 1 ? "match" : "matches"}`}
                 <span className={styles.hint}>↑↓ to move · Enter to open · Esc to close</span>
               </p>

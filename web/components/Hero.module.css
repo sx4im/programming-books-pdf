@@ -1,7 +1,7 @@
 .hero {
   padding: 48px 0 40px;
   border-bottom: 1px solid var(--hairline);
-  background: var(--canvas);
+  background: transparent;
 }
 
 .eyebrow {

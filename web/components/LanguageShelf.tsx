@@ -19,7 +19,7 @@ export function LanguageShelf({ languages, counts, selected }: Props) {
             Language shelves
           </h2>
           <p className={styles.sub}>
-            Tap a language to open its library page — search and filter books for that shelf only.
+            Pick a language to browse its shelf, filter by skill level, and search within that language.
           </p>
         </div>
         <div className={styles.grid}>

@@ -60,9 +60,9 @@ export function LibraryPage({ language, books }: Props) {
               <p className={styles.kicker}>Library shelf</p>
               <h1 className={styles.title}>{language.label} programming books</h1>
               <p className={styles.sub}>
-                {language.blurb}. {books.length} curated {language.label} books
-                from beginner to advanced. Search by title or author, filter by
-                level, then open a book.
+                {language.blurb}. Browse {books.length} {language.label} books
+                from beginner to advanced, filter by level, or search by title
+                and author.
               </p>
               <div className={styles.headerLinks}>
                 <Link className={styles.changeLang} href="/library">
