@@ -1,4 +1,8 @@
-import { getAdminSession, isAdminConfigured } from "../../../../lib/admin-auth";
+import {
+  getAdminLockoutFromServer,
+  getAdminSession,
+  isAdminConfigured,
+} from "../../../../lib/admin-auth";
 import { adminJson } from "../../../../lib/admin-http";
 import { getBookStorageMode } from "../../../../lib/books-server";
 
@@ -11,11 +15,15 @@ export async function GET() {
   const session = await getAdminSession();
 
   if (!session) {
+    const lockout = await getAdminLockoutFromServer();
     return adminJson({
       ok: true,
       authenticated: false,
       configured,
       storageMode,
+      locked: lockout.locked,
+      lockedUntil: lockout.lockedUntil,
+      attemptsRemaining: lockout.attemptsRemaining,
     });
   }
 

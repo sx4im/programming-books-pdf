@@ -29,8 +29,12 @@ registerHooks({
         shortCircuit: true,
         source: `
           let jar = new Map();
+          let hdrs = new Headers();
           export function __setCookies(entries) {
             jar = new Map(Object.entries(entries));
+          }
+          export function __setHeaders(entries) {
+            hdrs = new Headers(entries);
           }
           export async function cookies() {
             return {
@@ -39,6 +43,9 @@ registerHooks({
                 return value === undefined ? undefined : { name, value };
               },
             };
+          }
+          export async function headers() {
+            return hdrs;
           }
         `,
       };
@@ -60,6 +67,7 @@ registerHooks({
 
 const nextHeadersStub = await import("next/headers");
 const auth = await import("../lib/admin-auth.ts");
+const publicBooks = await import("../lib/public-books.ts");
 const validation = await import("../lib/book-validation.ts");
 
 const ENV_KEYS = [
@@ -177,6 +185,14 @@ withEnv(
       true,
     );
     assert.equal(auth.verifyAdminCredentials("admin", "wrong-pass"), false);
+
+    // Oversized password/username rejected immediately without running scrypt.
+    const tOver0 = performance.now();
+    const overResult = auth.verifyAdminCredentials("admin", "x".repeat(257));
+    const overMs = performance.now() - tOver0;
+    assert.equal(overResult, false);
+    assert.ok(overMs < 15, `Expected fast rejection for oversized password, took ${overMs.toFixed(3)}ms`);
+    assert.equal(auth.verifyAdminCredentials("u".repeat(129), "CorrectHorseBatteryStaple!"), false);
 
     // Even when username mismatches, scrypt still runs so timing does not fast-fail.
     const t0 = performance.now();
@@ -390,12 +406,13 @@ assert.equal(
   false,
 );
 
-// 7. Login rate limiter
+// 7. 3-try / 24-hour login lockout (IP, fingerprint, and signed HttpOnly cookie)
+auth.__clearLockoutsForTest();
 const ipA = "203.0.113.10";
 const ipB = "203.0.113.11";
 const startMs = 1_700_000_000_000;
 
-for (let i = 0; i < 5; i += 1) {
+for (let i = 0; i < 3; i += 1) {
   assert.deepEqual(auth.checkLoginRateLimit(ipA, startMs + i * 1000), {
     allowed: true,
   });
@@ -403,19 +420,19 @@ for (let i = 0; i < 5; i += 1) {
 }
 const blocked = auth.checkLoginRateLimit(ipA, startMs + 5000);
 assert.equal(blocked.allowed, false);
-assert.ok(blocked.retryAfterSec > 0);
+assert.ok(blocked.retryAfterSec >= 86390 && blocked.retryAfterSec <= 86400);
 assert.deepEqual(auth.checkLoginRateLimit(ipB, startMs + 5000), {
   allowed: true,
 });
 
-// Window expiration resets limit
+// 24h window expiration resets limit
 assert.deepEqual(
-  auth.checkLoginRateLimit(ipA, startMs + 15 * 60 * 1000 + 1),
+  auth.checkLoginRateLimit(ipA, startMs + 24 * 60 * 60 * 1000 + 5000),
   { allowed: true },
 );
 
 // Clear resets limit
-for (let i = 0; i < 5; i += 1) {
+for (let i = 0; i < 3; i += 1) {
   auth.recordFailedLoginAttempt(ipB, startMs + i * 1000);
 }
 assert.equal(auth.checkLoginRateLimit(ipB, startMs + 5000).allowed, false);
@@ -423,6 +440,96 @@ auth.clearLoginRateLimit(ipB);
 assert.deepEqual(auth.checkLoginRateLimit(ipB, startMs + 6000), {
   allowed: true,
 });
+
+await withEnvAsync(baseEnv, async () => {
+  auth.__clearLockoutsForTest();
+  const reqHeaders = {
+    "x-vercel-forwarded-for": "198.51.100.77",
+    "user-agent": "Mozilla/5.0 TestBrowser",
+    "accept-language": "en-US",
+  };
+  const makeReq = () =>
+    new Request("https://freecodebooks.vercel.app/api/admin/login", {
+      method: "POST",
+      headers: reqHeaders,
+    });
+
+  let lockCookie = null;
+  const f1 = auth.recordAdminLoginFailure(makeReq(), lockCookie, startMs);
+  assert.equal(f1.status.locked, false);
+  assert.equal(f1.status.attemptsRemaining, 2);
+  lockCookie = f1.cookieValue;
+  assert.ok(lockCookie);
+
+  const f2 = auth.recordAdminLoginFailure(makeReq(), lockCookie, startMs + 1000);
+  assert.equal(f2.status.locked, false);
+  assert.equal(f2.status.attemptsRemaining, 1);
+  lockCookie = f2.cookieValue;
+
+  const f3 = auth.recordAdminLoginFailure(makeReq(), lockCookie, startMs + 2000);
+  assert.equal(f3.status.locked, true);
+  assert.equal(f3.status.attemptsRemaining, 0);
+  assert.equal(f3.status.retryAfterSec, 86400);
+  assert.equal(f3.status.lockedUntil, startMs + 2000 + 86400 * 1000);
+  lockCookie = f3.cookieValue;
+
+  // Second browser without cookie on the same IP is also locked.
+  const secondBrowserHeaders = new Headers({
+    "x-vercel-forwarded-for": "198.51.100.77",
+    "user-agent": "curl/8.0",
+  });
+  const ipStatus = auth.getAdminLockoutStatus(secondBrowserHeaders, null, startMs + 3000);
+  assert.equal(ipStatus.locked, true);
+  assert.equal(ipStatus.attemptsRemaining, 0);
+
+  // Cold start simulation: memory wiped, signed HttpOnly cookie still enforces 24h lock!
+  auth.__clearLockoutsForTest();
+  const mobileSwitchHeaders = new Headers({
+    "x-vercel-forwarded-for": "198.51.100.99",
+    "user-agent": "Mozilla/5.0 TestBrowser",
+  });
+  const coldStartStatus = auth.getAdminLockoutStatus(
+    mobileSwitchHeaders,
+    lockCookie,
+    startMs + 3000,
+  );
+  assert.equal(coldStartStatus.locked, true);
+  assert.equal(coldStartStatus.attemptsRemaining, 0);
+
+  // Tampered lockout cookie is ignored.
+  const [enc, sig] = lockCookie.split(".");
+  const badLockCookie = `${enc}.${sig.slice(0, -1)}${sig.endsWith("A") ? "B" : "A"}`;
+  assert.equal(
+    auth.getAdminLockoutStatus(mobileSwitchHeaders, badLockCookie, startMs + 3000).locked,
+    false,
+  );
+
+  // Server helper reads headers() + cookies().
+  nextHeadersStub.__setHeaders(mobileSwitchHeaders);
+  nextHeadersStub.__setCookies({ [auth.ADMIN_LOCKOUT_COOKIE]: lockCookie });
+  const srvLock = await auth.getAdminLockoutFromServer();
+  // Note: startMs is in the past vs Date.now(), so verify with current-time token too.
+  assert.equal(srvLock.locked, false);
+  const nowSec = Math.floor(Date.now() / 1000);
+  const liveToken = auth.createLockoutToken(3, nowSec + 3600, "fp-live");
+  nextHeadersStub.__setCookies({ [auth.ADMIN_LOCKOUT_COOKIE]: liveToken });
+  const liveSrvLock = await auth.getAdminLockoutFromServer();
+  assert.equal(liveSrvLock.locked, true);
+  assert.equal(liveSrvLock.attemptsRemaining, 0);
+
+  // Clear unlocks IP + fingerprint.
+  auth.recordAdminLoginFailure(makeReq(), null, startMs);
+  auth.clearAdminLockout(makeReq());
+  assert.equal(auth.getAdminLockoutStatus(new Headers(reqHeaders), null, startMs + 5000).locked, false);
+});
+
+// 7b. isDrivePdfUrl checks
+assert.equal(publicBooks.isDrivePdfUrl("https://drive.google.com/file/d/abc/view"), true);
+assert.equal(publicBooks.isDrivePdfUrl("https://drive.usercontent.google.com/u/0/uc?id=abc"), true);
+assert.equal(publicBooks.isDrivePdfUrl("https://docs.google.com/document/d/abc/edit"), true);
+assert.equal(publicBooks.isDrivePdfUrl("http://drive.google.com/file/d/abc/view"), false);
+assert.equal(publicBooks.isDrivePdfUrl("https://www.manning.com/books/grokking"), false);
+assert.equal(publicBooks.isDrivePdfUrl(""), false);
 
 // 8. Book validation
 const validRes = validation.validateBookInput({

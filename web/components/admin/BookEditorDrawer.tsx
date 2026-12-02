@@ -6,7 +6,7 @@ import { LANGUAGES } from "../../data/languages";
 import type { BookStorageMode } from "../../lib/books-server";
 import { isDrivePdfUrl } from "../../lib/public-books";
 import { CATEGORIES, type Book, type Category } from "../../lib/types";
-import { AlertIcon, CloseIcon } from "./AdminIcons";
+import { AlertIcon, ChevronDownIcon, CloseIcon } from "./AdminIcons";
 import styles from "./BookEditorDrawer.module.css";
 
 type Props = {
@@ -100,6 +100,8 @@ export function BookEditorDrawer({
   const titleInputRef = useRef<HTMLInputElement>(null);
   const previewImgRef = useRef<HTMLImageElement>(null);
   const previousFocusRef = useRef<HTMLElement | null>(null);
+  const handleCloseRef = useRef<() => void>(() => {});
+  const submitFormRef = useRef<() => Promise<void>>(async () => {});
 
   const [mounted, setMounted] = useState(false);
   const [values, setValues] = useState<FormValues>(() =>
@@ -226,6 +228,11 @@ export function BookEditorDrawer({
   }, [busy, isReadonly, values, mode, book, onSaved]);
 
   useEffect(() => {
+    handleCloseRef.current = handleClose;
+    submitFormRef.current = submitForm;
+  });
+
+  useEffect(() => {
     if (!open) return;
 
     previousFocusRef.current =
@@ -242,13 +249,13 @@ export function BookEditorDrawer({
     function onKeyDown(e: KeyboardEvent) {
       if (e.key === "Escape") {
         e.preventDefault();
-        handleClose();
+        handleCloseRef.current();
         return;
       }
 
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "s") {
         e.preventDefault();
-        void submitForm();
+        void submitFormRef.current();
         return;
       }
 
@@ -276,7 +283,7 @@ export function BookEditorDrawer({
       window.removeEventListener("keydown", onKeyDown);
       previousFocusRef.current?.focus();
     };
-  }, [open, handleClose, submitForm]);
+  }, [open]);
 
   if (!open || !mounted) return null;
 
@@ -526,24 +533,27 @@ export function BookEditorDrawer({
                 <label className={styles.label} htmlFor={`${baseId}-language`}>
                   Language
                 </label>
-                <select
-                  id={`${baseId}-language`}
-                  name="language"
-                  className={styles.select}
-                  value={values.language}
-                  onChange={(e) => updateField("language", e.target.value)}
-                  disabled={busy}
-                  aria-invalid={Boolean(fieldErrors.language)}
-                  aria-describedby={
-                    fieldErrors.language ? `${baseId}-language-err` : undefined
-                  }
-                >
-                  {LANGUAGES.map((lang) => (
-                    <option key={lang.id} value={lang.id}>
-                      {lang.label}
-                    </option>
-                  ))}
-                </select>
+                <div className={styles.selectWrap}>
+                  <select
+                    id={`${baseId}-language`}
+                    name="language"
+                    className={styles.select}
+                    value={values.language}
+                    onChange={(e) => updateField("language", e.target.value)}
+                    disabled={busy}
+                    aria-invalid={Boolean(fieldErrors.language)}
+                    aria-describedby={
+                      fieldErrors.language ? `${baseId}-language-err` : undefined
+                    }
+                  >
+                    {LANGUAGES.map((lang) => (
+                      <option key={lang.id} value={lang.id}>
+                        {lang.label}
+                      </option>
+                    ))}
+                  </select>
+                  <ChevronDownIcon size={15} className={styles.selectChevron} />
+                </div>
                 {fieldErrors.language ? (
                   <p
                     id={`${baseId}-language-err`}
@@ -558,26 +568,29 @@ export function BookEditorDrawer({
                 <label className={styles.label} htmlFor={`${baseId}-category`}>
                   Category
                 </label>
-                <select
-                  id={`${baseId}-category`}
-                  name="category"
-                  className={styles.select}
-                  value={values.category}
-                  onChange={(e) =>
-                    updateField("category", e.target.value as Category)
-                  }
-                  disabled={busy}
-                  aria-invalid={Boolean(fieldErrors.category)}
-                  aria-describedby={
-                    fieldErrors.category ? `${baseId}-category-err` : undefined
-                  }
-                >
-                  {EDITABLE_CATEGORIES.map((cat) => (
-                    <option key={cat.id} value={cat.id}>
-                      {cat.label}
-                    </option>
-                  ))}
-                </select>
+                <div className={styles.selectWrap}>
+                  <select
+                    id={`${baseId}-category`}
+                    name="category"
+                    className={styles.select}
+                    value={values.category}
+                    onChange={(e) =>
+                      updateField("category", e.target.value as Category)
+                    }
+                    disabled={busy}
+                    aria-invalid={Boolean(fieldErrors.category)}
+                    aria-describedby={
+                      fieldErrors.category ? `${baseId}-category-err` : undefined
+                    }
+                  >
+                    {EDITABLE_CATEGORIES.map((cat) => (
+                      <option key={cat.id} value={cat.id}>
+                        {cat.label}
+                      </option>
+                    ))}
+                  </select>
+                  <ChevronDownIcon size={15} className={styles.selectChevron} />
+                </div>
                 {fieldErrors.category ? (
                   <p
                     id={`${baseId}-category-err`}

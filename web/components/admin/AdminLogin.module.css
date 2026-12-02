@@ -75,7 +75,8 @@
 }
 
 .warning,
-.error {
+.error,
+.lockBox {
   margin-top: 16px;
   display: flex;
   align-items: flex-start;
@@ -103,17 +104,25 @@
   font-size: 12px;
 }
 
-.error {
+.error,
+.lockBox {
   background: #fef3f2;
   border: 1px solid #fecdca;
   color: #b42318;
   font-variant-numeric: tabular-nums;
 }
 
-[data-theme="dark"] .error {
+[data-theme="dark"] .error,
+[data-theme="dark"] .lockBox {
   background: rgba(249, 112, 102, 0.1);
   border-color: rgba(249, 112, 102, 0.28);
   color: #fca5a5;
+}
+
+.lockTimer {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
 }
 
 .bannerIcon {

@@ -341,10 +341,29 @@
   color: var(--ink);
 }
 
-.langSelect {
+.selectWrap {
+  position: relative;
+  display: flex;
+  align-items: center;
   width: 100%;
+  min-width: 0;
+}
+
+.selectChevron {
+  position: absolute;
+  right: 12px;
+  color: var(--muted);
+  pointer-events: none;
+  flex: none;
+}
+
+.langSelect {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 100%;
+  min-width: 0;
   height: var(--control-h);
-  padding: 0 10px;
+  padding: 0 36px 0 12px;
   border-radius: var(--radius-md);
   border: 1px solid var(--hairline-strong);
   background: var(--canvas);
@@ -352,6 +371,8 @@
   font-family: inherit;
   font-size: 14px;
   font-variant-numeric: tabular-nums;
+  text-overflow: ellipsis;
+  cursor: pointer;
 }
 
 .viewToggle {
@@ -517,32 +538,6 @@
   overflow: hidden;
   background: var(--surface);
   border: 1px solid var(--hairline);
-}
-
-.coverEditBtn {
-  position: absolute;
-  top: 8px;
-  right: 8px;
-  z-index: 3;
-  appearance: none;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 34px;
-  height: 34px;
-  padding: 0;
-  border-radius: var(--radius-md);
-  border: 1px solid var(--hairline-strong);
-  background: var(--canvas);
-  color: var(--ink);
-  cursor: pointer;
-  transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
-}
-
-.coverEditBtn:hover {
-  background: var(--inverse);
-  color: var(--on-inverse);
-  border-color: var(--inverse);
 }
 
 .cardMeta {

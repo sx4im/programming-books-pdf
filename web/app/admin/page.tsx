@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
 import { AdminDashboard } from "../../components/admin/AdminDashboard";
 import { AdminLogin } from "../../components/admin/AdminLogin";
-import { getAdminSession, isAdminConfigured } from "../../lib/admin-auth";
+import {
+  getAdminLockoutFromServer,
+  getAdminSession,
+  isAdminConfigured,
+} from "../../lib/admin-auth";
 import { getBookStorageMode, getBooksForAdmin } from "../../lib/books-server";
 
 export const dynamic = "force-dynamic";
@@ -21,7 +25,14 @@ export default async function AdminPage() {
   const storageMode = getBookStorageMode();
 
   if (!session) {
-    return <AdminLogin configured={configured} />;
+    const lockout = await getAdminLockoutFromServer();
+    return (
+      <AdminLogin
+        configured={configured}
+        initialLockedUntil={lockout.locked ? lockout.lockedUntil : null}
+        initialAttemptsRemaining={lockout.attemptsRemaining}
+      />
+    );
   }
 
   const books = await getBooksForAdmin();

@@ -283,7 +283,10 @@ export async function getAllBooks(): Promise<Book[]> {
 
   try {
     const res = await fetch(url, {
-      headers: githubHeaders(token, "application/vnd.github.raw+json"),
+      headers: {
+        ...githubHeaders(token, "application/vnd.github.raw+json"),
+        "Cache-Control": "no-cache",
+      },
       next: { revalidate: 300, tags: ["books"] },
     });
     if (!res.ok) return BUNDLED_BOOKS;

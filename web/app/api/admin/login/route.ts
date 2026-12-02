@@ -1,14 +1,18 @@
+import { cookies } from "next/headers";
 import {
+  ADMIN_LOCKOUT_COOKIE,
+  ADMIN_MAX_LOGIN_ATTEMPTS,
   ADMIN_SESSION_COOKIE,
   adminCookieOptions,
   authFailureDelay,
-  checkLoginRateLimit,
-  clearLoginRateLimit,
+  clearAdminLockout,
   createAdminSessionToken,
-  getClientIp,
+  createLockoutToken,
+  getAdminLockoutStatus,
   getConfiguredAdminUsername,
+  getMachineFingerprintFromHeaders,
   isAdminConfigured,
-  recordFailedLoginAttempt,
+  recordAdminLoginFailure,
   verifyAdminCredentials,
   verifySameOrigin,
 } from "../../../../lib/admin-auth";
@@ -29,20 +33,41 @@ export async function POST(req: Request) {
     );
   }
 
-  const ip = getClientIp(req);
-  const limit = checkLoginRateLimit(ip);
-  if (!limit.allowed) {
-    return adminJson(
+  const jar = await cookies();
+  const lockoutCookie = jar.get(ADMIN_LOCKOUT_COOKIE)?.value;
+  const limit = getAdminLockoutStatus(req.headers, lockoutCookie);
+
+  if (limit.locked) {
+    const res = adminJson(
       {
         ok: false,
-        error: "Too many failed login attempts. Try again later.",
+        locked: true,
+        error: "Admin panel is locked for 24 hours after 3 failed attempts.",
         retryAfterSec: limit.retryAfterSec,
+        lockedUntil: limit.lockedUntil,
+        attemptsRemaining: 0,
       },
       {
-        status: 429,
+        status: 423,
         headers: { "Retry-After": String(limit.retryAfterSec) },
       },
     );
+    if (limit.resetAtSec) {
+      const fp = getMachineFingerprintFromHeaders(req.headers);
+      const token = createLockoutToken(
+        ADMIN_MAX_LOGIN_ATTEMPTS,
+        limit.resetAtSec,
+        fp,
+      );
+      if (token) {
+        res.cookies.set(
+          ADMIN_LOCKOUT_COOKIE,
+          token,
+          adminCookieOptions(req, limit.retryAfterSec),
+        );
+      }
+    }
+    return res;
   }
 
   const parsed = await readJsonBody(req);
@@ -71,20 +96,58 @@ export async function POST(req: Request) {
     );
   }
 
-  if (!verifyAdminCredentials(username, password)) {
-    recordFailedLoginAttempt(ip);
-    await authFailureDelay();
+  if (username.trim().length > 128 || password.length > 256) {
     return adminJson(
-      { ok: false, error: "Invalid username or password." },
-      { status: 401 },
+      { ok: false, error: "Credentials exceed allowed length." },
+      { status: 400 },
     );
   }
 
-  clearLoginRateLimit(ip);
+  if (!verifyAdminCredentials(username, password)) {
+    const failure = recordAdminLoginFailure(req, lockoutCookie);
+    await authFailureDelay();
+
+    const res = failure.status.locked
+      ? adminJson(
+          {
+            ok: false,
+            locked: true,
+            error: "Admin panel is locked for 24 hours after 3 failed attempts.",
+            retryAfterSec: failure.status.retryAfterSec,
+            lockedUntil: failure.status.lockedUntil,
+            attemptsRemaining: 0,
+          },
+          {
+            status: 423,
+            headers: { "Retry-After": String(failure.status.retryAfterSec) },
+          },
+        )
+      : adminJson(
+          {
+            ok: false,
+            locked: false,
+            error: "Invalid username or password.",
+            attemptsRemaining: failure.status.attemptsRemaining,
+          },
+          { status: 401 },
+        );
+
+    if (failure.cookieValue) {
+      res.cookies.set(
+        ADMIN_LOCKOUT_COOKIE,
+        failure.cookieValue,
+        adminCookieOptions(req, failure.cookieMaxAgeSec),
+      );
+    }
+    return res;
+  }
+
+  clearAdminLockout(req);
   const configuredUser = getConfiguredAdminUsername() ?? username.trim();
   const token = createAdminSessionToken(configuredUser);
 
   const res = adminJson({ ok: true, username: configuredUser });
   res.cookies.set(ADMIN_SESSION_COOKIE, token, adminCookieOptions(req));
+  res.cookies.set(ADMIN_LOCKOUT_COOKIE, "", adminCookieOptions(req, 0));
   return res;
 }

@@ -14,6 +14,7 @@ import { ThemeToggle } from "../ThemeToggle";
 import {
   AlertIcon,
   CheckIcon,
+  ChevronDownIcon,
   CloseIcon,
   GridIcon,
   ListIcon,
@@ -373,19 +374,22 @@ export function AdminDashboard({
               ) : null}
             </div>
 
-            <select
-              className={styles.langSelect}
-              aria-label="Filter by language"
-              value={selectedLang}
-              onChange={(e) => updateLang(e.target.value)}
-            >
-              <option value="all">All languages ({books.length})</option>
-              {LANGUAGES.map((lang) => (
-                <option key={lang.id} value={lang.id}>
-                  {lang.label} ({counts.byLang.get(lang.id) ?? 0})
-                </option>
-              ))}
-            </select>
+            <div className={styles.selectWrap}>
+              <select
+                className={styles.langSelect}
+                aria-label="Filter by language"
+                value={selectedLang}
+                onChange={(e) => updateLang(e.target.value)}
+              >
+                <option value="all">All languages ({books.length})</option>
+                {LANGUAGES.map((lang) => (
+                  <option key={lang.id} value={lang.id}>
+                    {lang.label} ({counts.byLang.get(lang.id) ?? 0})
+                  </option>
+                ))}
+              </select>
+              <ChevronDownIcon size={15} className={styles.selectChevron} />
+            </div>
 
             <div
               className={styles.viewToggle}
@@ -499,15 +503,6 @@ export function AdminDashboard({
                       src={coverSrcForBook(book)}
                       title={book.title}
                     />
-                    <button
-                      type="button"
-                      className={styles.coverEditBtn}
-                      aria-label={`Edit ${book.title}`}
-                      title="Edit book"
-                      onClick={() => openEdit(book)}
-                    >
-                      <PencilIcon size={15} />
-                    </button>
                   </div>
 
                   <div className={styles.cardMeta}>
