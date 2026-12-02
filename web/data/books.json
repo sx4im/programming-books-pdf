@@ -5692,12 +5692,12 @@
   {
     "id": "julia-machine-learning-with-julia",
     "title": "Machine Learning with Julia",
-    "author": "",
+    "author": "Jeremiah D. Deng",
     "language": "julia",
     "category": "specialized",
     "edition": "1st Edition",
-    "driveUrl": "https://www.packtpub.com/product/machine-learning-with-julia/9781839218408",
-    "coverImage": ""
+    "driveUrl": "",
+    "coverImage": "https://books.google.com.pk/books/publisher/content?id=vI_REQAAQBAJ&pg=PR2&img=1&zoom=3&hl=en&bul=1&sig=ACfU3U2Pr8IpQBevSX-2kTLNWuZ4yqYckw&w=1280"
   },
   {
     "id": "julia-quantitative-economics-with-julia",
