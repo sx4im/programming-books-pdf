@@ -177,6 +177,7 @@ function isBlocked(host) {
 }
 
 function isDrive(host) {
+  if (!host) return false;
   return (
     host === "drive.google.com" ||
     host === "docs.google.com" ||
@@ -197,8 +198,12 @@ function main() {
 
   for (const book of books) {
     const url = (book.driveUrl || "").trim();
-    if (!url || url === "PDF_LINK" || url === "#" || url === "()") {
-      errors.push(`${book.id}: missing or placeholder URL`);
+    if (!url) {
+      // Empty driveUrl is valid: /admin saves cleared links as "" ("Request book" on site).
+      continue;
+    }
+    if (url === "PDF_LINK" || url === "#" || url === "()") {
+      errors.push(`${book.id}: placeholder URL`);
       continue;
     }
     if (!/^https:\/\//i.test(url)) {
@@ -231,8 +236,9 @@ function main() {
   const driveCount = books.filter((b) =>
     isDrive(hostOf(b.driveUrl))
   ).length;
+  const emptyCount = books.filter((b) => !(b.driveUrl || "").trim()).length;
   console.log(
-    `OK: ${books.length} books validated (${driveCount} Google Drive links).`
+    `OK: ${books.length} books validated (${driveCount} Google Drive links, ${emptyCount} pending links).`
   );
 }
 

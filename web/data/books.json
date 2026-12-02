@@ -720,6 +720,66 @@
     "coverImage": "https://m.media-amazon.com/images/P/0134610997.01.L.jpg"
   },
   {
+    "id": "python-python-in-a-nutshell",
+    "title": "Python in a Nutshell",
+    "author": "Alex Martelli, Anna Martelli Ravenscroft, Steve Holden, Paul McGuire",
+    "language": "python",
+    "category": "references",
+    "edition": "4th Edition",
+    "driveUrl": "https://www.oreilly.com/library/view/python-in-a/9781098113544/",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781098113551-L.jpg"
+  },
+  {
+    "id": "python-programming-python",
+    "title": "Programming Python",
+    "author": "Mark Lutz",
+    "language": "python",
+    "category": "advanced",
+    "edition": "4th Edition",
+    "driveUrl": "https://www.amazon.com/dp/0596158106",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780596158101-L.jpg"
+  },
+  {
+    "id": "python-python-workout",
+    "title": "Python Workout",
+    "author": "Reuven M. Lerner",
+    "language": "python",
+    "category": "intermediate",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.manning.com/books/python-workout-second-edition",
+    "coverImage": "https://m.media-amazon.com/images/P/1633435350.01.LZZZZZZZ.jpg"
+  },
+  {
+    "id": "python-classic-computer-science-problems-in-python",
+    "title": "Classic Computer Science Problems in Python",
+    "author": "David Kopec",
+    "language": "python",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.manning.com/books/classic-computer-science-problems-in-python",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781617295980-L.jpg"
+  },
+  {
+    "id": "python-web-scraping-with-python",
+    "title": "Web Scraping with Python",
+    "author": "Ryan Mitchell",
+    "language": "python",
+    "category": "specialized",
+    "edition": "3rd Edition",
+    "driveUrl": "https://www.oreilly.com/library/view/web-scraping-with/9781098145347/",
+    "coverImage": "https://m.media-amazon.com/images/P/1098145356.01.LZZZZZZZ.jpg"
+  },
+  {
+    "id": "python-introduction-to-computation-and-programming-using-python",
+    "title": "Introduction to Computation and Programming Using Python",
+    "author": "John V. Guttag",
+    "language": "python",
+    "category": "beginner",
+    "edition": "3rd Edition",
+    "driveUrl": "https://www.amazon.com/dp/0262542366",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780262542364-L.jpg"
+  },
+  {
     "id": "javascript-javascript-from-beginner-to-professional",
     "title": "JavaScript from Beginner to Professional",
     "author": "Laurence Lars Svekis, Maaike van Putten, Rob Percival",
@@ -1258,6 +1318,66 @@
     "edition": "3rd Edition",
     "driveUrl": "https://drive.google.com/file/d/1TLqPvemKX4PaRs2zA5JN_09Vvb17BPTU/view?usp=drive_link",
     "coverImage": "https://m.media-amazon.com/images/P/1449316859.01.L.jpg"
+  },
+  {
+    "id": "javascript-javascript-crash-course",
+    "title": "JavaScript Crash Course",
+    "author": "Nick Morgan",
+    "language": "javascript",
+    "category": "beginner",
+    "edition": "1st Edition",
+    "driveUrl": "https://nostarch.com/javascript-crash-course",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781718502260-L.jpg"
+  },
+  {
+    "id": "javascript-javascript-patterns",
+    "title": "JavaScript Patterns",
+    "author": "Stoyan Stefanov",
+    "language": "javascript",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/0596806752",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780596806750-L.jpg"
+  },
+  {
+    "id": "javascript-javascript-cookbook",
+    "title": "JavaScript Cookbook",
+    "author": "Adam D. Scott, Matthew MacDonald, Shelley Powers",
+    "language": "javascript",
+    "category": "references",
+    "edition": "3rd Edition",
+    "driveUrl": "https://www.amazon.com/dp/1492055751",
+    "coverImage": "https://m.media-amazon.com/images/P/1492055751.01.LZZZZZZZ.jpg"
+  },
+  {
+    "id": "javascript-node-js-in-action",
+    "title": "Node.js in Action",
+    "author": "Alex Young, Bradley Meck, Mike Cantelon",
+    "language": "javascript",
+    "category": "specialized",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.manning.com/books/node-js-in-action-second-edition",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781617292576-L.jpg"
+  },
+  {
+    "id": "javascript-high-performance-browser-networking",
+    "title": "High Performance Browser Networking",
+    "author": "Ilya Grigorik",
+    "language": "javascript",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1449344763",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781449344764-L.jpg"
+  },
+  {
+    "id": "javascript-fluent-react",
+    "title": "Fluent React",
+    "author": "Tejas Kumar",
+    "language": "javascript",
+    "category": "specialized",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.oreilly.com/library/view/fluent-react/9781098138707/",
+    "coverImage": "https://m.media-amazon.com/images/P/1098138716.01.LZZZZZZZ.jpg"
   },
   {
     "id": "java-think-java",
@@ -2080,6 +2200,56 @@
     "coverImage": "https://covers.openlibrary.org/b/isbn/9781491938690-L.jpg"
   },
   {
+    "id": "java-thinking-in-java",
+    "title": "Thinking in Java",
+    "author": "Bruce Eckel",
+    "language": "java",
+    "category": "intermediate",
+    "edition": "4th Edition",
+    "driveUrl": "https://www.amazon.com/dp/0131872486",
+    "coverImage": "https://m.media-amazon.com/images/P/0131872486.01.L.jpg"
+  },
+  {
+    "id": "java-growing-object-oriented-software-guided-by-tests",
+    "title": "Growing Object-Oriented Software, Guided by Tests",
+    "author": "Steve Freeman, Nat Pryce",
+    "language": "java",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/0321503627",
+    "coverImage": "https://m.media-amazon.com/images/P/0321503627.01.L.jpg"
+  },
+  {
+    "id": "java-functional-programming-in-java",
+    "title": "Functional Programming in Java",
+    "author": "Venkat Subramaniam",
+    "language": "java",
+    "category": "intermediate",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.amazon.com/dp/1680509799",
+    "coverImage": "https://m.media-amazon.com/images/P/1680509799.01.L.jpg"
+  },
+  {
+    "id": "java-java-generics-and-collections",
+    "title": "Java Generics and Collections",
+    "author": "Maurice Naftalin, Philip Wadler, Stuart Marks",
+    "language": "java",
+    "category": "intermediate",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.amazon.com/dp/1098136721",
+    "coverImage": "https://m.media-amazon.com/images/P/1098136721.01.L.jpg"
+  },
+  {
+    "id": "java-troubleshooting-java",
+    "title": "Troubleshooting Java",
+    "author": "Laurențiu Spilcă",
+    "language": "java",
+    "category": "intermediate",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.amazon.com/dp/1633435571",
+    "coverImage": "https://m.media-amazon.com/images/P/1633435571.01.L.jpg"
+  },
+  {
     "id": "csharp-head-first-c",
     "title": "Head First C#",
     "author": "Andrew Stellman, Jennifer Greene",
@@ -2470,6 +2640,56 @@
     "coverImage": "/covers/reference.svg"
   },
   {
+    "id": "csharp-microsoft-visual-c-step-by-step",
+    "title": "Microsoft Visual C# Step by Step",
+    "author": "John Sharp",
+    "language": "csharp",
+    "category": "beginner",
+    "edition": "10th Edition",
+    "driveUrl": "https://www.amazon.com/dp/0137619839",
+    "coverImage": "https://m.media-amazon.com/images/P/0137619839.01.L.jpg"
+  },
+  {
+    "id": "csharp-the-c-type-system",
+    "title": "The C# Type System",
+    "author": "Steve Love",
+    "language": "csharp",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1718501587",
+    "coverImage": "https://m.media-amazon.com/images/P/1718501587.01.L.jpg"
+  },
+  {
+    "id": "csharp-c-cookbook-modern-recipes-for-professional-developers",
+    "title": "C# Cookbook: Modern Recipes for Professional Developers",
+    "author": "Joe Mayo",
+    "language": "csharp",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1492093696",
+    "coverImage": "https://m.media-amazon.com/images/P/1492093696.01.L.jpg"
+  },
+  {
+    "id": "csharp-code-that-fits-in-your-head-heuristics-for-software-engineering",
+    "title": "Code That Fits in Your Head: Heuristics for Software Engineering",
+    "author": "Mark Seemann",
+    "language": "csharp",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/0137464401",
+    "coverImage": "https://m.media-amazon.com/images/P/0137464401.01.L.jpg"
+  },
+  {
+    "id": "csharp-building-web-apis-with-asp-net-core",
+    "title": "Building Web APIs with ASP.NET Core",
+    "author": "Valerio De Sanctis",
+    "language": "csharp",
+    "category": "specialized",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1633439488",
+    "coverImage": "https://m.media-amazon.com/images/P/1633439488.01.L.jpg"
+  },
+  {
     "id": "c-c-programming-a-modern-approach",
     "title": "C Programming: A Modern Approach",
     "author": "K. N. King",
@@ -2790,6 +3010,66 @@
     "coverImage": "/covers/reference.svg"
   },
   {
+    "id": "c-c-traps-and-pitfalls",
+    "title": "C Traps and Pitfalls",
+    "author": "Andrew Koenig",
+    "language": "c",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/0201179288",
+    "coverImage": "https://m.media-amazon.com/images/I/81LXR+Dnb2L._SL1500_.jpg"
+  },
+  {
+    "id": "c-c-a-reference-manual",
+    "title": "C: A Reference Manual",
+    "author": "Samuel P. Harbison III, Guy L. Steele Jr.",
+    "language": "c",
+    "category": "references",
+    "edition": "5th Edition",
+    "driveUrl": "https://www.amazon.com/dp/013089592X",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780130895929-L.jpg"
+  },
+  {
+    "id": "c-unix-network-programming-volume-1-the-sockets-networking-api",
+    "title": "UNIX Network Programming, Volume 1: The Sockets Networking API",
+    "author": "W. Richard Stevens, Bill Fenner, Andrew M. Rudoff",
+    "language": "c",
+    "category": "specialized",
+    "edition": "3rd Edition",
+    "driveUrl": "https://www.amazon.com/dp/0131411551",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780131411555-L.jpg"
+  },
+  {
+    "id": "c-pointers-on-c",
+    "title": "Pointers on C",
+    "author": "Kenneth A. Reek",
+    "language": "c",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/0673999866",
+    "coverImage": "https://m.media-amazon.com/images/I/81EShWHGquL._SL1500_.jpg"
+  },
+  {
+    "id": "c-mastering-algorithms-with-c",
+    "title": "Mastering Algorithms with C",
+    "author": "Kyle Loudon",
+    "language": "c",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1565924533",
+    "coverImage": "https://m.media-amazon.com/images/I/91B3z1tOvdL._SL1500_.jpg"
+  },
+  {
+    "id": "c-the-practice-of-programming",
+    "title": "The Practice of Programming",
+    "author": "Brian W. Kernighan, Rob Pike",
+    "language": "c",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/020161586X",
+    "coverImage": "https://m.media-amazon.com/images/I/71a9H3K9cgL._SL1500_.jpg"
+  },
+  {
     "id": "cpp-c-primer",
     "title": "C++ Primer",
     "author": "Stanley B. Lippman, Josée Lajoie, Barbara E. Moo",
@@ -3070,6 +3350,66 @@
     "coverImage": "https://m.media-amazon.com/images/P/0596004966.01.L.jpg"
   },
   {
+    "id": "cpp-modern-c-design-generic-programming-and-design-patterns-applied",
+    "title": "Modern C++ Design: Generic Programming and Design Patterns Applied",
+    "author": "Andrei Alexandrescu",
+    "language": "cpp",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/0201704315",
+    "coverImage": "https://m.media-amazon.com/images/I/81TgDTOMtNL._SL1500_.jpg"
+  },
+  {
+    "id": "cpp-c-coding-standards-101-rules-guidelines-and-best-practices",
+    "title": "C++ Coding Standards: 101 Rules, Guidelines, and Best Practices",
+    "author": "Herb Sutter, Andrei Alexandrescu",
+    "language": "cpp",
+    "category": "references",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/0321113586",
+    "coverImage": "https://m.media-amazon.com/images/I/81e3aOO1eqL._SL1500_.jpg"
+  },
+  {
+    "id": "cpp-more-effective-c-35-new-ways-to-improve-your-programs-and-designs",
+    "title": "More Effective C++: 35 New Ways to Improve Your Programs and Designs",
+    "author": "Scott Meyers",
+    "language": "cpp",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/020163371X",
+    "coverImage": "https://m.media-amazon.com/images/I/71S7qoMnirL._SL1500_.jpg"
+  },
+  {
+    "id": "cpp-inside-the-c-object-model",
+    "title": "Inside the C++ Object Model",
+    "author": "Stanley B. Lippman",
+    "language": "cpp",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/0201834545",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780201834543-L.jpg"
+  },
+  {
+    "id": "cpp-functional-programming-in-c",
+    "title": "Functional Programming in C++",
+    "author": "Ivan Čukić",
+    "language": "cpp",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.manning.com/books/functional-programming-in-c-plus-plus",
+    "coverImage": "https://images.manning.com/360/480/resize/book/8/03abc29-b9b8-4803-bcee-a70437a08634/cukic_FPinCplusplushires.png"
+  },
+  {
+    "id": "cpp-embracing-modern-c-safely",
+    "title": "Embracing Modern C++ Safely",
+    "author": "John Lakos, Vittorio Romeo, Rostislav Khlebnikov, Alisdair Meredith",
+    "language": "cpp",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/0137380356",
+    "coverImage": "https://m.media-amazon.com/images/I/71xB0Yhdm5L._SL1500_.jpg"
+  },
+  {
     "id": "typescript-learning-typescript",
     "title": "Learning TypeScript",
     "author": "Josh Goldberg",
@@ -3258,6 +3598,56 @@
     "edition": "Official Reference",
     "driveUrl": "https://www.typescriptlang.org/docs/handbook/utility-types.html",
     "coverImage": "/covers/reference.svg"
+  },
+  {
+    "id": "typescript-programming-with-types",
+    "title": "Programming with Types",
+    "author": "Vlad Riscutia",
+    "language": "typescript",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.manning.com/books/programming-with-types",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781617296413-L.jpg"
+  },
+  {
+    "id": "typescript-pro-typescript",
+    "title": "Pro TypeScript",
+    "author": "Steve Fenton",
+    "language": "typescript",
+    "category": "intermediate",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.amazon.com/dp/1484232488",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781484232484-L.jpg"
+  },
+  {
+    "id": "typescript-typescript-in-50-lessons",
+    "title": "TypeScript in 50 Lessons",
+    "author": "Stefan Baumgartner",
+    "language": "typescript",
+    "category": "beginner",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/3945749905",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9783945749906-L.jpg"
+  },
+  {
+    "id": "typescript-test-driven-development-with-react-and-typescript",
+    "title": "Test-Driven Development with React and TypeScript",
+    "author": "Juntao Qiu",
+    "language": "typescript",
+    "category": "specialized",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.amazon.com/dp/1484296478",
+    "coverImage": "https://m.media-amazon.com/images/P/1484296478.01.LZZZZZZZ.jpg"
+  },
+  {
+    "id": "typescript-hands-on-functional-programming-with-typescript",
+    "title": "Hands-On Functional Programming with TypeScript",
+    "author": "Remo H. Jansen",
+    "language": "typescript",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1788831438",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781788831437-L.jpg"
   },
   {
     "id": "go-the-go-programming-language",
@@ -3478,6 +3868,56 @@
     "edition": "1st Edition",
     "driveUrl": "https://drive.google.com/file/d/1_VBBGh5PhrSdmYemSOxk7sfOtUOHTeAa/view?usp=drive_link",
     "coverImage": "https://covers.openlibrary.org/b/id/8508549-L.jpg"
+  },
+  {
+    "id": "go-distributed-services-with-go-your-guide-to-reliable-scalable-and-maintainable-sy",
+    "title": "Distributed Services with Go: Your Guide to Reliable, Scalable, and Maintainable Systems",
+    "author": "Travis Jeffery",
+    "language": "go",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://pragprog.com/titles/tjgo/distributed-services-with-go/",
+    "coverImage": "https://m.media-amazon.com/images/I/81V-zeC865S._SL1500_.jpg"
+  },
+  {
+    "id": "go-writing-a-compiler-in-go",
+    "title": "Writing A Compiler In Go",
+    "author": "Thorsten Ball",
+    "language": "go",
+    "category": "specialized",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/398201610X",
+    "coverImage": "https://m.media-amazon.com/images/I/710SI3mARRL._SL1500_.jpg"
+  },
+  {
+    "id": "go-go-web-programming",
+    "title": "Go Web Programming",
+    "author": "Sau Sheong Chang",
+    "language": "go",
+    "category": "specialized",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.manning.com/books/go-web-programming",
+    "coverImage": "https://images.manning.com/360/480/resize/book/9/908c77b-4a21-488b-b992-cf2ddeb678f0/Chang-GWP-HI.png"
+  },
+  {
+    "id": "go-practical-go-building-scalable-network-and-non-network-applications",
+    "title": "Practical Go: Building Scalable Network and Non-Network Applications",
+    "author": "Amit Saha",
+    "language": "go",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.wiley.com/en-us/Practical+Go%3A+Building+Scalable+Network+and+Non+Network+Applications-p-9781119773818",
+    "coverImage": "https://m.media-amazon.com/images/I/51NFh6CaYEL._SL1254_.jpg"
+  },
+  {
+    "id": "go-learn-concurrent-programming-with-go",
+    "title": "Learn Concurrent Programming with Go",
+    "author": "James Cutajar",
+    "language": "go",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.manning.com/books/learn-concurrent-programming-with-go",
+    "coverImage": "https://m.media-amazon.com/images/I/714Mx85DZAL._SL1500_.jpg"
   },
   {
     "id": "rust-the-rust-programming-language",
@@ -3710,6 +4150,56 @@
     "coverImage": "https://books.google.com/books/content?id=WkJa0AEACAAJ&printsec=frontcover&img=1&zoom=1"
   },
   {
+    "id": "rust-learn-rust-in-a-month-of-lunches",
+    "title": "Learn Rust in a Month of Lunches",
+    "author": "David MacLeod",
+    "language": "rust",
+    "category": "beginner",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.manning.com/books/learn-rust-in-a-month-of-lunches",
+    "coverImage": "https://m.media-amazon.com/images/I/61G8fop3VvL._SL1500_.jpg"
+  },
+  {
+    "id": "rust-async-rust-unleashing-the-power-of-fearless-concurrency",
+    "title": "Async Rust: Unleashing the Power of Fearless Concurrency",
+    "author": "Maxwell Flitton, Caroline Morton",
+    "language": "rust",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1098149092",
+    "coverImage": "https://m.media-amazon.com/images/I/81LxVfeH3lL._SL1500_.jpg"
+  },
+  {
+    "id": "rust-write-powerful-rust-macros",
+    "title": "Write Powerful Rust Macros",
+    "author": "Sam Van Overmeire",
+    "language": "rust",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.manning.com/books/write-powerful-rust-macros",
+    "coverImage": "https://images.manning.com/360/480/resize/book/e/b818353-2dd1-457f-88b5-f834767f7302/Overmeire-HI.png"
+  },
+  {
+    "id": "rust-rust-servers-services-and-apps",
+    "title": "Rust Servers, Services, and Apps",
+    "author": "Prabhu Eshwarla",
+    "language": "rust",
+    "category": "specialized",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.manning.com/books/rust-servers-services-and-apps",
+    "coverImage": "https://images.manning.com/360/480/resize/book/5/2b20041-ccf9-4c67-87e5-2317decc0e3d/Eshwarla-RSSA-HI.png"
+  },
+  {
+    "id": "rust-rust-brain-teasers-exercise-your-mind",
+    "title": "Rust Brain Teasers: Exercise Your Mind",
+    "author": "Herbert Wolverson",
+    "language": "rust",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://pragprog.com/titles/hwrustbrain/rust-brain-teasers/",
+    "coverImage": "https://m.media-amazon.com/images/I/71ZG9qclG3L._SL1500_.jpg"
+  },
+  {
     "id": "php-head-first-php-mysql",
     "title": "Head First PHP & MySQL",
     "author": "Lynn Beighley",
@@ -3910,6 +4400,56 @@
     "coverImage": "/covers/reference.svg"
   },
   {
+    "id": "php-php-in-action",
+    "title": "PHP in Action",
+    "author": "Dagfinn Reiersøl, Marcus Baker, Chris Shiflett",
+    "language": "php",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.manning.com/books/php-in-action",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781932394757-L.jpg"
+  },
+  {
+    "id": "php-essential-php-security",
+    "title": "Essential PHP Security",
+    "author": "Chris Shiflett",
+    "language": "php",
+    "category": "specialized",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/059600656X",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780596006563-L.jpg"
+  },
+  {
+    "id": "php-php-8-solutions",
+    "title": "PHP 8 Solutions",
+    "author": "David Powers",
+    "language": "php",
+    "category": "intermediate",
+    "edition": "5th Edition",
+    "driveUrl": "https://www.amazon.com/dp/1484271408",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781484271407-L.jpg"
+  },
+  {
+    "id": "php-modernizing-legacy-applications-in-php",
+    "title": "Modernizing Legacy Applications in PHP",
+    "author": "Paul M. Jones",
+    "language": "php",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://leanpub.com/mlaphp",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781312100633-L.jpg"
+  },
+  {
+    "id": "php-pro-php-8-mvc",
+    "title": "Pro PHP 8 MVC",
+    "author": "Christopher Pitt",
+    "language": "php",
+    "category": "advanced",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.amazon.com/dp/148426956X",
+    "coverImage": "https://m.media-amazon.com/images/P/148426956X.01.LZZZZZZZ.jpg"
+  },
+  {
     "id": "kotlin-head-first-kotlin",
     "title": "Head First Kotlin",
     "author": "Dawn Griffiths, David Griffiths",
@@ -4078,6 +4618,56 @@
     "edition": "Online Resource",
     "driveUrl": "https://play.kotlinlang.org/byExample/overview",
     "coverImage": "/covers/reference.svg"
+  },
+  {
+    "id": "kotlin-java-to-kotlin-a-refactoring-guidebook",
+    "title": "Java to Kotlin: A Refactoring Guidebook",
+    "author": "Duncan McGregor, Nat Pryce",
+    "language": "kotlin",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1492082279",
+    "coverImage": "https://m.media-amazon.com/images/P/1492082279.01.L.jpg"
+  },
+  {
+    "id": "kotlin-functional-programming-in-kotlin",
+    "title": "Functional Programming in Kotlin",
+    "author": "Marco Vermeulen, Rúnar Bjarnason, Paul Chiusano",
+    "language": "kotlin",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/161729716X",
+    "coverImage": "https://m.media-amazon.com/images/P/161729716X.01.L.jpg"
+  },
+  {
+    "id": "kotlin-kotlin-cookbook-a-problem-focused-approach",
+    "title": "Kotlin Cookbook: A Problem-Focused Approach",
+    "author": "Ken Kousen",
+    "language": "kotlin",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1492046671",
+    "coverImage": "https://m.media-amazon.com/images/P/1492046671.01.L.jpg"
+  },
+  {
+    "id": "kotlin-head-first-android-development",
+    "title": "Head First Android Development",
+    "author": "Dawn Griffiths, David Griffiths",
+    "language": "kotlin",
+    "category": "beginner",
+    "edition": "3rd Edition",
+    "driveUrl": "https://www.amazon.com/dp/149207652X",
+    "coverImage": "https://m.media-amazon.com/images/P/149207652X.01.L.jpg"
+  },
+  {
+    "id": "kotlin-kotlin-apprentice",
+    "title": "Kotlin Apprentice",
+    "author": "Irina Galata, Victoria Gonda, Joe Howard, Ellen Shapiro",
+    "language": "kotlin",
+    "category": "beginner",
+    "edition": "3rd Edition",
+    "driveUrl": "https://www.amazon.com/dp/1950325377",
+    "coverImage": "https://m.media-amazon.com/images/P/1950325377.01.L.jpg"
   },
   {
     "id": "sql-sql-practice-problems",
@@ -4300,6 +4890,66 @@
     "coverImage": "https://m.media-amazon.com/images/P/0078022150.01.L.jpg"
   },
   {
+    "id": "sql-postgresql-up-and-running",
+    "title": "PostgreSQL: Up and Running",
+    "author": "Regina O. Obe, Leo S. Hsu",
+    "language": "sql",
+    "category": "intermediate",
+    "edition": "3rd Edition",
+    "driveUrl": "https://www.amazon.com/dp/1491963417",
+    "coverImage": "https://m.media-amazon.com/images/P/1491963417.01.L.jpg"
+  },
+  {
+    "id": "sql-sql-and-relational-theory-how-to-write-accurate-sql-code",
+    "title": "SQL and Relational Theory: How to Write Accurate SQL Code",
+    "author": "C. J. Date",
+    "language": "sql",
+    "category": "advanced",
+    "edition": "3rd Edition",
+    "driveUrl": "https://www.amazon.com/dp/1491941170",
+    "coverImage": "https://m.media-amazon.com/images/P/1491941170.01.L.jpg"
+  },
+  {
+    "id": "sql-t-sql-querying",
+    "title": "T-SQL Querying",
+    "author": "Itzik Ben-Gan, Adam Machanic, Dejan Sarka, Kevin Farlee",
+    "language": "sql",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/0735685045",
+    "coverImage": "https://m.media-amazon.com/images/P/0735685045.01.L.jpg"
+  },
+  {
+    "id": "sql-mysql-cookbook",
+    "title": "MySQL Cookbook",
+    "author": "Sveta Smirnova, Alkin Tezuysal",
+    "language": "sql",
+    "category": "intermediate",
+    "edition": "4th Edition",
+    "driveUrl": "https://www.amazon.com/dp/1492093165",
+    "coverImage": "https://m.media-amazon.com/images/P/1492093165.01.L.jpg"
+  },
+  {
+    "id": "sql-the-data-warehouse-toolkit-the-definitive-guide-to-dimensional-modeling",
+    "title": "The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling",
+    "author": "Ralph Kimball, Margy Ross",
+    "language": "sql",
+    "category": "specialized",
+    "edition": "3rd Edition",
+    "driveUrl": "https://www.amazon.com/dp/1118530802",
+    "coverImage": "https://m.media-amazon.com/images/P/1118530802.01.L.jpg"
+  },
+  {
+    "id": "sql-sql-pocket-guide",
+    "title": "SQL Pocket Guide",
+    "author": "Alice Zhao",
+    "language": "sql",
+    "category": "references",
+    "edition": "4th Edition",
+    "driveUrl": "https://www.amazon.com/dp/1492090409",
+    "coverImage": "https://m.media-amazon.com/images/P/1492090409.01.L.jpg"
+  },
+  {
     "id": "swift-swift-apprentice",
     "title": "Swift Apprentice",
     "author": "Ehab Amer, Alexis Gallagher, Matt Galloway",
@@ -4488,6 +5138,46 @@
     "edition": "",
     "driveUrl": "https://drive.google.com/file/d/1GhSi3SP499yqX8ZX-qcldFalkIlB7Pue/view?usp=sharing",
     "coverImage": "/covers/reference.svg"
+  },
+  {
+    "id": "swift-ios-15-programming-fundamentals-with-swift",
+    "title": "iOS 15 Programming Fundamentals with Swift",
+    "author": "Matt Neuburg",
+    "language": "swift",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.oreilly.com/library/view/ios-15-programming/9781098118495/",
+    "coverImage": "https://m.media-amazon.com/images/P/1098118502.01.L.jpg"
+  },
+  {
+    "id": "swift-ios-unit-testing-by-example",
+    "title": "iOS Unit Testing by Example",
+    "author": "Jon Reid",
+    "language": "swift",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://pragprog.com/titles/jrlegios/ios-unit-testing-by-example/",
+    "coverImage": "https://m.media-amazon.com/images/P/1680506811.01.L.jpg"
+  },
+  {
+    "id": "swift-mastering-swift-6",
+    "title": "Mastering Swift 6",
+    "author": "Jon Hoffman",
+    "language": "swift",
+    "category": "advanced",
+    "edition": "7th Edition",
+    "driveUrl": "https://www.amazon.com/dp/1836203691",
+    "coverImage": "https://m.media-amazon.com/images/P/1836203691.01.L.jpg"
+  },
+  {
+    "id": "swift-server-side-swift-with-vapor",
+    "title": "Server-Side Swift with Vapor",
+    "author": "Tim Condon, Tanner Nelson, Jonas Schwartz, Logan Wright",
+    "language": "swift",
+    "category": "specialized",
+    "edition": "3rd Edition",
+    "driveUrl": "https://www.amazon.com/dp/195032527X",
+    "coverImage": "https://m.media-amazon.com/images/P/195032527X.01.L.jpg"
   },
   {
     "id": "ruby-the-well-grounded-rubyist",
@@ -4730,6 +5420,66 @@
     "coverImage": "/covers/reference.svg"
   },
   {
+    "id": "ruby-polished-ruby-programming",
+    "title": "Polished Ruby Programming",
+    "author": "Jeremy Evans",
+    "language": "ruby",
+    "category": "advanced",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.amazon.com/dp/1803243643",
+    "coverImage": "https://m.media-amazon.com/images/P/1803243643.01.LZZZZZZZ.jpg"
+  },
+  {
+    "id": "ruby-layered-design-for-ruby-on-rails-applications",
+    "title": "Layered Design for Ruby on Rails Applications",
+    "author": "Vladimir Dementyev",
+    "language": "ruby",
+    "category": "specialized",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.amazon.com/dp/1806114232",
+    "coverImage": "https://m.media-amazon.com/images/P/1806114232.01.LZZZZZZZ.jpg"
+  },
+  {
+    "id": "ruby-high-performance-postgresql-for-rails",
+    "title": "High Performance PostgreSQL for Rails",
+    "author": "Andrew Atkinson",
+    "language": "ruby",
+    "category": "specialized",
+    "edition": "1st Edition",
+    "driveUrl": "https://pragprog.com/titles/aapsql/high-performance-postgresql-for-rails/",
+    "coverImage": "https://pragprog.com/titles/aapsql/aapsql-large.jpg"
+  },
+  {
+    "id": "ruby-modern-front-end-development-for-rails",
+    "title": "Modern Front-End Development for Rails",
+    "author": "Noel Rappin",
+    "language": "ruby",
+    "category": "specialized",
+    "edition": "2nd Edition",
+    "driveUrl": "https://pragprog.com/titles/nrclient2/modern-front-end-development-for-rails-second-edition/",
+    "coverImage": "https://pragprog.com/titles/nrclient2/nrclient2-large.jpg"
+  },
+  {
+    "id": "ruby-rails-antipatterns",
+    "title": "Rails AntiPatterns",
+    "author": "Chad Pytel, Tammer Saleh",
+    "language": "ruby",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/0321604814",
+    "coverImage": "https://m.media-amazon.com/images/P/0321604814.01.LZZZZZZZ.jpg"
+  },
+  {
+    "id": "ruby-mastering-ruby-closures",
+    "title": "Mastering Ruby Closures",
+    "author": "Benjamin Tan Wei Hao",
+    "language": "ruby",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1680502611",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781680502619-L.jpg"
+  },
+  {
     "id": "dart-flutter-for-dummies",
     "title": "Flutter for Dummies",
     "author": "Barry Burd",
@@ -4910,6 +5660,46 @@
     "coverImage": "/covers/reference.svg"
   },
   {
+    "id": "dart-dart-in-action",
+    "title": "Dart in Action",
+    "author": "Chris Buckett",
+    "language": "dart",
+    "category": "beginner",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.manning.com/books/dart-in-action",
+    "coverImage": "https://images.manning.com/360/480/resize/book/2/8f0e5be-5c25-48be-911f-f175a62f230e/buckett.png"
+  },
+  {
+    "id": "dart-beginning-flutter-a-hands-on-guide-to-app-development",
+    "title": "Beginning Flutter: A Hands-On Guide to App Development",
+    "author": "Marco L. Napoli",
+    "language": "dart",
+    "category": "beginner",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1119550823",
+    "coverImage": "https://m.media-amazon.com/images/P/1119550823.01.L.jpg"
+  },
+  {
+    "id": "dart-flutter-engineering",
+    "title": "Flutter Engineering",
+    "author": "Majid Hajian",
+    "language": "dart",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/B0CSPN31J6",
+    "coverImage": "https://m.media-amazon.com/images/P/B0CSPN31J6.01.L.jpg"
+  },
+  {
+    "id": "dart-flutter-complete-reference-2-0",
+    "title": "Flutter Complete Reference 2.0",
+    "author": "Alberto Miola",
+    "language": "dart",
+    "category": "references",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.amazon.com/dp/B0C5P7VXBL",
+    "coverImage": "https://m.media-amazon.com/images/P/B0C5P7VXBL.01.L.jpg"
+  },
+  {
     "id": "scala-scala-3-book",
     "title": "Scala 3 Book",
     "author": "",
@@ -5078,6 +5868,56 @@
     "edition": "Online Resource",
     "driveUrl": "https://docs.scala-lang.org/tour/tour-of-scala.html",
     "coverImage": "/covers/reference.svg"
+  },
+  {
+    "id": "scala-programming-scala",
+    "title": "Programming Scala",
+    "author": "Dean Wampler",
+    "language": "scala",
+    "category": "intermediate",
+    "edition": "3rd Edition",
+    "driveUrl": "https://www.amazon.com/dp/1492077895",
+    "coverImage": "https://m.media-amazon.com/images/P/1492077895.01.L.jpg"
+  },
+  {
+    "id": "scala-get-programming-with-scala",
+    "title": "Get Programming with Scala",
+    "author": "Daniela Sfregola",
+    "language": "scala",
+    "category": "beginner",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1617295272",
+    "coverImage": "https://m.media-amazon.com/images/P/1617295272.01.L.jpg"
+  },
+  {
+    "id": "scala-functional-and-reactive-domain-modeling",
+    "title": "Functional and Reactive Domain Modeling",
+    "author": "Debasish Ghosh",
+    "language": "scala",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1617292249",
+    "coverImage": "https://m.media-amazon.com/images/P/1617292249.01.L.jpg"
+  },
+  {
+    "id": "scala-learning-concurrent-programming-in-scala",
+    "title": "Learning Concurrent Programming in Scala",
+    "author": "Aleksandar Prokopec",
+    "language": "scala",
+    "category": "advanced",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.amazon.com/dp/1786466899",
+    "coverImage": "https://m.media-amazon.com/images/P/1786466899.01.L.jpg"
+  },
+  {
+    "id": "scala-functional-programming-simplified",
+    "title": "Functional Programming, Simplified",
+    "author": "Alvin Alexander",
+    "language": "scala",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1979788782",
+    "coverImage": "https://m.media-amazon.com/images/P/1979788782.01.L.jpg"
   },
   {
     "id": "elixir-elixir-getting-started-guide",
@@ -5260,6 +6100,56 @@
     "coverImage": "/covers/reference.svg"
   },
   {
+    "id": "elixir-the-little-elixir-otp-guidebook",
+    "title": "The Little Elixir & OTP Guidebook",
+    "author": "Benjamin Tan Wei Hao",
+    "language": "elixir",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.manning.com/books/the-little-elixir-and-otp-guidebook",
+    "coverImage": "https://images.manning.com/360/480/resize/book/2/cf70537-0068-4d76-b254-3082c3bc12a3/TanWeiHao_final.png"
+  },
+  {
+    "id": "elixir-concurrent-data-processing-in-elixir",
+    "title": "Concurrent Data Processing in Elixir",
+    "author": "Svilen Gospodinov",
+    "language": "elixir",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://pragprog.com/titles/sgdpelixir/concurrent-data-processing-in-elixir/",
+    "coverImage": "https://m.media-amazon.com/images/P/1680508199.01.L.jpg"
+  },
+  {
+    "id": "elixir-testing-elixir",
+    "title": "Testing Elixir",
+    "author": "Andrea Leopardi, Jeffrey Matthias",
+    "language": "elixir",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://pragprog.com/titles/lmelixir/testing-elixir/",
+    "coverImage": "https://m.media-amazon.com/images/P/1680507826.01.L.jpg"
+  },
+  {
+    "id": "elixir-real-time-phoenix",
+    "title": "Real-Time Phoenix",
+    "author": "Stephen Bussey",
+    "language": "elixir",
+    "category": "specialized",
+    "edition": "1st Edition",
+    "driveUrl": "https://pragprog.com/titles/sbsockets/real-time-phoenix/",
+    "coverImage": "https://m.media-amazon.com/images/P/1680507192.01.L.jpg"
+  },
+  {
+    "id": "elixir-genetic-algorithms-in-elixir",
+    "title": "Genetic Algorithms in Elixir",
+    "author": "Sean Moriarity",
+    "language": "elixir",
+    "category": "specialized",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/168050794X",
+    "coverImage": "https://m.media-amazon.com/images/P/168050794X.01.L.jpg"
+  },
+  {
     "id": "shell-the-linux-command-line",
     "title": "The Linux Command Line",
     "author": "William Shotts",
@@ -5388,6 +6278,46 @@
     "edition": "2nd Edition",
     "driveUrl": "https://www.amazon.com/dp/1484200772",
     "coverImage": "https://m.media-amazon.com/images/P/1484200772.01.L.jpg"
+  },
+  {
+    "id": "shell-the-unix-programming-environment",
+    "title": "The UNIX Programming Environment",
+    "author": "Brian W. Kernighan, Rob Pike",
+    "language": "shell",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/013937681X",
+    "coverImage": "https://m.media-amazon.com/images/P/013937681X.01.L.jpg"
+  },
+  {
+    "id": "shell-unix-power-tools",
+    "title": "UNIX Power Tools",
+    "author": "Shelley Powers, Jerry Peek, Tim O'Reilly, Mike Loukides",
+    "language": "shell",
+    "category": "references",
+    "edition": "3rd Edition",
+    "driveUrl": "https://www.oreilly.com/library/view/unix-power-tools/0596003307/",
+    "coverImage": "https://m.media-amazon.com/images/P/0596003307.01.L.jpg"
+  },
+  {
+    "id": "shell-sed-awk",
+    "title": "sed & awk",
+    "author": "Dale Dougherty, Arnold Robbins",
+    "language": "shell",
+    "category": "intermediate",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.oreilly.com/library/view/sed-awk-2nd/1565922255/",
+    "coverImage": "https://m.media-amazon.com/images/P/1565922255.01.L.jpg"
+  },
+  {
+    "id": "shell-efficient-linux-at-the-command-line-boost-your-command-line-skills",
+    "title": "Efficient Linux at the Command Line: Boost Your Command-Line Skills",
+    "author": "Daniel J. Barrett",
+    "language": "shell",
+    "category": "beginner",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1098113403",
+    "coverImage": "https://m.media-amazon.com/images/P/1098113403.01.L.jpg"
   },
   {
     "id": "r-r-for-data-science",
@@ -5580,6 +6510,46 @@
     "coverImage": "/covers/reference.svg"
   },
   {
+    "id": "r-statistical-rethinking-a-bayesian-course-with-examples-in-r-and-stan",
+    "title": "Statistical Rethinking: A Bayesian Course with Examples in R and Stan",
+    "author": "Richard McElreath",
+    "language": "r",
+    "category": "specialized",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.amazon.com/dp/036713991X",
+    "coverImage": "https://m.media-amazon.com/images/P/036713991X.01.L.jpg"
+  },
+  {
+    "id": "r-the-book-of-r-a-first-course-in-programming-and-statistics",
+    "title": "The Book of R: A First Course in Programming and Statistics",
+    "author": "Tilman M. Davies",
+    "language": "r",
+    "category": "beginner",
+    "edition": "2nd Edition",
+    "driveUrl": "https://nostarch.com/bookofr",
+    "coverImage": "https://m.media-amazon.com/images/P/1718503687.01.L.jpg"
+  },
+  {
+    "id": "r-tidy-modeling-with-r-a-framework-for-modeling-in-the-tidyverse",
+    "title": "Tidy Modeling with R: A Framework for Modeling in the Tidyverse",
+    "author": "Max Kuhn, Julia Silge",
+    "language": "r",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1492096482",
+    "coverImage": "https://m.media-amazon.com/images/P/1492096482.01.L.jpg"
+  },
+  {
+    "id": "r-r-markdown-the-definitive-guide",
+    "title": "R Markdown: The Definitive Guide",
+    "author": "Yihui Xie, J.J. Allaire, Garrett Grolemund",
+    "language": "r",
+    "category": "specialized",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1138359335",
+    "coverImage": "https://m.media-amazon.com/images/P/1138359335.01.L.jpg"
+  },
+  {
     "id": "julia-think-julia-how-to-think-like-a-computer-scientist",
     "title": "Think Julia: How to Think Like a Computer Scientist",
     "author": "Ben Lauwens, Allen B. Downey",
@@ -5738,6 +6708,46 @@
     "edition": "Online Resource",
     "driveUrl": "https://juliaacademy.com/",
     "coverImage": "/covers/reference.svg"
+  },
+  {
+    "id": "julia-julia-for-data-analysis",
+    "title": "Julia for Data Analysis",
+    "author": "Bogumił Kamiński",
+    "language": "julia",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.manning.com/books/julia-for-data-analysis",
+    "coverImage": "https://images.manning.com/360/480/resize/book/1/ab08cba-654c-4c02-9138-ffeb80afc15e/Kaminski-HI.png"
+  },
+  {
+    "id": "julia-practical-julia-a-hands-on-introduction-for-scientific-minds",
+    "title": "Practical Julia: A Hands-On Introduction for Scientific Minds",
+    "author": "Lee Phillips",
+    "language": "julia",
+    "category": "beginner",
+    "edition": "1st Edition",
+    "driveUrl": "https://nostarch.com/practical-julia",
+    "coverImage": "https://m.media-amazon.com/images/P/1718502761.01.L.jpg"
+  },
+  {
+    "id": "julia-hands-on-design-patterns-and-best-practices-with-julia",
+    "title": "Hands-On Design Patterns and Best Practices with Julia",
+    "author": "Tom Kwong",
+    "language": "julia",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/183864881X",
+    "coverImage": "https://m.media-amazon.com/images/P/183864881X.01.L.jpg"
+  },
+  {
+    "id": "julia-mastering-julia",
+    "title": "Mastering Julia",
+    "author": "Malcolm Sherrington",
+    "language": "julia",
+    "category": "advanced",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.amazon.com/dp/1805129791",
+    "coverImage": "https://m.media-amazon.com/images/P/1805129791.01.L.jpg"
   },
   {
     "id": "htmlcss-html-and-css-design-and-build-websites",
@@ -5900,6 +6910,66 @@
     "coverImage": "/covers/reference.svg"
   },
   {
+    "id": "htmlcss-head-first-html-and-css",
+    "title": "Head First HTML and CSS",
+    "author": "Elisabeth Robson, Eric Freeman",
+    "language": "htmlcss",
+    "category": "beginner",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.amazon.com/dp/0596159900",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780596159900-L.jpg"
+  },
+  {
+    "id": "htmlcss-designing-with-web-standards",
+    "title": "Designing with Web Standards",
+    "author": "Jeffrey Zeldman, Ethan Marcotte",
+    "language": "htmlcss",
+    "category": "intermediate",
+    "edition": "3rd Edition",
+    "driveUrl": "https://www.amazon.com/dp/0321616952",
+    "coverImage": "https://m.media-amazon.com/images/P/0321616952.01.LZZZZZZZ.jpg"
+  },
+  {
+    "id": "htmlcss-bulletproof-web-design",
+    "title": "Bulletproof Web Design",
+    "author": "Dan Cederholm",
+    "language": "htmlcss",
+    "category": "intermediate",
+    "edition": "3rd Edition",
+    "driveUrl": "https://www.amazon.com/dp/0321808355",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780321808356-L.jpg"
+  },
+  {
+    "id": "htmlcss-css-mastery",
+    "title": "CSS Mastery",
+    "author": "Andy Budd, Emil Björklund",
+    "language": "htmlcss",
+    "category": "advanced",
+    "edition": "3rd Edition",
+    "driveUrl": "https://www.amazon.com/dp/1430258632",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781430258636-L.jpg"
+  },
+  {
+    "id": "htmlcss-html5-the-missing-manual",
+    "title": "HTML5: The Missing Manual",
+    "author": "Matthew MacDonald",
+    "language": "htmlcss",
+    "category": "beginner",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.amazon.com/dp/1449363261",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781449363260-L.jpg"
+  },
+  {
+    "id": "htmlcss-web-accessibility-cookbook",
+    "title": "Web Accessibility Cookbook",
+    "author": "Manuel Matuzovic",
+    "language": "htmlcss",
+    "category": "specialized",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.oreilly.com/library/view/web-accessibility-cookbook/9781098145590/",
+    "coverImage": "https://m.media-amazon.com/images/P/1098145607.01.LZZZZZZZ.jpg"
+  },
+  {
     "id": "lua-programming-in-lua",
     "title": "Programming in Lua",
     "author": "Roberto Ierusalimschy",
@@ -6008,6 +7078,56 @@
     "edition": "Online Resource",
     "driveUrl": "https://lua-users.org/wiki/",
     "coverImage": "/covers/reference.svg"
+  },
+  {
+    "id": "lua-world-of-warcraft-programming",
+    "title": "World of Warcraft Programming",
+    "author": "James Whitehead II, Rick Roe",
+    "language": "lua",
+    "category": "specialized",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.amazon.com/dp/0470481285",
+    "coverImage": "https://m.media-amazon.com/images/P/0470481285.01.L.jpg"
+  },
+  {
+    "id": "lua-game-development-with-lua",
+    "title": "Game Development with Lua",
+    "author": "Paul Schuytema, Mark Manyen",
+    "language": "lua",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1584504048",
+    "coverImage": "https://m.media-amazon.com/images/P/1584504048.01.L.jpg"
+  },
+  {
+    "id": "lua-lua-game-development-cookbook",
+    "title": "Lua Game Development Cookbook",
+    "author": "Mário Kašuba",
+    "language": "lua",
+    "category": "specialized",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1849515506",
+    "coverImage": "https://m.media-amazon.com/images/P/1849515506.01.L.jpg"
+  },
+  {
+    "id": "lua-love-for-lua-game-programming",
+    "title": "LÖVE for Lua Game Programming",
+    "author": "Darmie Akinlaja",
+    "language": "lua",
+    "category": "beginner",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1782161600",
+    "coverImage": "https://m.media-amazon.com/images/P/1782161600.01.L.jpg"
+  },
+  {
+    "id": "lua-coding-with-roblox-lua-in-24-hours-the-official-roblox-guide",
+    "title": "Coding with Roblox Lua in 24 Hours: The Official Roblox Guide",
+    "author": "Official Roblox Books",
+    "language": "lua",
+    "category": "beginner",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/0136829422",
+    "coverImage": "https://m.media-amazon.com/images/P/0136829422.01.L.jpg"
   },
   {
     "id": "matlab-matlab-for-engineers",
@@ -6120,6 +7240,46 @@
     "coverImage": "/covers/reference.svg"
   },
   {
+    "id": "matlab-numerical-computing-with-matlab",
+    "title": "Numerical Computing with MATLAB",
+    "author": "Cleve B. Moler",
+    "language": "matlab",
+    "category": "intermediate",
+    "edition": "Revised Reprint",
+    "driveUrl": "https://www.amazon.com/dp/0898716608",
+    "coverImage": "https://m.media-amazon.com/images/P/0898716608.01.L.jpg"
+  },
+  {
+    "id": "matlab-introduction-to-matlab-for-engineers",
+    "title": "Introduction to MATLAB for Engineers",
+    "author": "William J. Palm III",
+    "language": "matlab",
+    "category": "beginner",
+    "edition": "3rd Edition",
+    "driveUrl": "https://www.amazon.com/dp/0073534870",
+    "coverImage": "https://m.media-amazon.com/images/P/0073534870.01.L.jpg"
+  },
+  {
+    "id": "matlab-numerical-methods-for-engineers-and-scientists-an-introduction-with-applications",
+    "title": "Numerical Methods for Engineers and Scientists: An Introduction with Applications Using MATLAB",
+    "author": "Amos Gilat, Vish Subramaniam",
+    "language": "matlab",
+    "category": "specialized",
+    "edition": "3rd Edition",
+    "driveUrl": "https://www.amazon.com/dp/1118554930",
+    "coverImage": "https://m.media-amazon.com/images/P/1118554930.01.L.jpg"
+  },
+  {
+    "id": "matlab-physical-modeling-in-matlab",
+    "title": "Physical Modeling in MATLAB",
+    "author": "Allen B. Downey",
+    "language": "matlab",
+    "category": "specialized",
+    "edition": "Version 4.0",
+    "driveUrl": "https://github.com/AllenDowney/PhysicalModelingInMatlab",
+    "coverImage": "https://m.media-amazon.com/images/P/0615185509.01.L.jpg"
+  },
+  {
     "id": "assembly-code-the-hidden-language-of-computer-hardware-and-software",
     "title": "Code: The Hidden Language of Computer Hardware and Software",
     "author": "Charles Petzold",
@@ -6228,6 +7388,66 @@
     "edition": "Online Resource",
     "driveUrl": "https://en.wikibooks.org/wiki/X86_Assembly",
     "coverImage": "/covers/reference.svg"
+  },
+  {
+    "id": "assembly-modern-x86-assembly-language-programming-covers-x86-64-bit-avx-avx2-and-avx-512",
+    "title": "Modern X86 Assembly Language Programming: Covers x86 64-bit, AVX, AVX2, and AVX-512",
+    "author": "Daniel Kusswurm",
+    "language": "assembly",
+    "category": "intermediate",
+    "edition": "3rd Edition",
+    "driveUrl": "https://www.amazon.com/dp/1484296028",
+    "coverImage": "https://m.media-amazon.com/images/I/61RbnxdtaxL._SL1180_.jpg"
+  },
+  {
+    "id": "assembly-programming-with-64-bit-arm-assembly-language-single-board-computer-development",
+    "title": "Programming with 64-Bit ARM Assembly Language: Single Board Computer Development for Raspberry Pi and Mobile Devices",
+    "author": "Stephen Smith",
+    "language": "assembly",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1484258800",
+    "coverImage": "https://m.media-amazon.com/images/I/61ResDxJwdL._SL1254_.jpg"
+  },
+  {
+    "id": "assembly-the-elements-of-computing-systems-building-a-modern-computer-from-first-principl",
+    "title": "The Elements of Computing Systems: Building a Modern Computer from First Principles",
+    "author": "Noam Nisan, Shimon Schocken",
+    "language": "assembly",
+    "category": "beginner",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.amazon.com/dp/0262539802",
+    "coverImage": "https://m.media-amazon.com/images/I/815pKeCPvyL._SL1500_.jpg"
+  },
+  {
+    "id": "assembly-practical-binary-analysis-build-your-own-linux-tools-for-binary-instrumentation",
+    "title": "Practical Binary Analysis: Build Your Own Linux Tools for Binary Instrumentation, Analysis, and Disassembly",
+    "author": "Dennis Andriesse",
+    "language": "assembly",
+    "category": "specialized",
+    "edition": "1st Edition",
+    "driveUrl": "https://nostarch.com/practical-binary-analysis",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781593279127-L.jpg"
+  },
+  {
+    "id": "assembly-assembly-language-for-x86-processors",
+    "title": "Assembly Language for x86 Processors",
+    "author": "Kip R. Irvine",
+    "language": "assembly",
+    "category": "beginner",
+    "edition": "8th Edition",
+    "driveUrl": "https://www.amazon.com/dp/0135381657",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780135381656-L.jpg"
+  },
+  {
+    "id": "assembly-write-great-code-volume-1-understanding-the-machine",
+    "title": "Write Great Code, Volume 1: Understanding the Machine",
+    "author": "Randall Hyde",
+    "language": "assembly",
+    "category": "beginner",
+    "edition": "2nd Edition",
+    "driveUrl": "https://nostarch.com/writegreatcode1_2e",
+    "coverImage": "https://m.media-amazon.com/images/I/71vwtR-UzzL._SL1500_.jpg"
   },
   {
     "id": "haskell-learn-you-a-haskell-for-great-good",
@@ -6350,6 +7570,56 @@
     "coverImage": "/covers/reference.svg"
   },
   {
+    "id": "haskell-haskell-the-craft-of-functional-programming",
+    "title": "Haskell: The Craft of Functional Programming",
+    "author": "Simon Thompson",
+    "language": "haskell",
+    "category": "beginner",
+    "edition": "3rd Edition",
+    "driveUrl": "https://www.amazon.com/dp/0201882957",
+    "coverImage": "https://m.media-amazon.com/images/P/0201882957.01.L.jpg"
+  },
+  {
+    "id": "haskell-the-haskell-school-of-expression",
+    "title": "The Haskell School of Expression",
+    "author": "Paul Hudak",
+    "language": "haskell",
+    "category": "beginner",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/0521644089",
+    "coverImage": "https://m.media-amazon.com/images/P/0521644089.01.L.jpg"
+  },
+  {
+    "id": "haskell-effective-haskell",
+    "title": "Effective Haskell",
+    "author": "Rebecca Skinner",
+    "language": "haskell",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://pragprog.com/titles/rshaskell/effective-haskell/",
+    "coverImage": "https://m.media-amazon.com/images/P/1680509349.01.L.jpg"
+  },
+  {
+    "id": "haskell-learn-haskell-by-example",
+    "title": "Learn Haskell by Example",
+    "author": "Philipp Hagenlocher",
+    "language": "haskell",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.manning.com/books/learn-haskell-by-example",
+    "coverImage": "https://images.manning.com/360/480/resize/book/b/4f0e4e5-9810-4424-af8d-bc47ac30c3e7/Hagenlocher-HI.png"
+  },
+  {
+    "id": "haskell-algorithm-design-with-haskell",
+    "title": "Algorithm Design with Haskell",
+    "author": "Richard Bird, Jeremy Gibbons",
+    "language": "haskell",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1108491618",
+    "coverImage": "https://m.media-amazon.com/images/P/1108491618.01.L.jpg"
+  },
+  {
     "id": "powershell-learn-windows-powershell-in-a-month-of-lunches",
     "title": "Learn Windows PowerShell in a Month of Lunches",
     "author": "Travis Plunk, James Petty, Tyler Leonhardt",
@@ -6458,6 +7728,46 @@
     "edition": "Online Resource",
     "driveUrl": "https://www.powershellgallery.com/",
     "coverImage": "/covers/reference.svg"
+  },
+  {
+    "id": "powershell-windows-powershell-in-action",
+    "title": "Windows PowerShell in Action",
+    "author": "Bruce Payette, Richard Siddaway",
+    "language": "powershell",
+    "category": "advanced",
+    "edition": "3rd Edition",
+    "driveUrl": "https://www.manning.com/books/windows-powershell-in-action-third-edition",
+    "coverImage": "https://images.manning.com/360/480/resize/book/5/bb2d427-efbd-4105-88af-d859cde19883/Payette-WPS-3ed-HI.png"
+  },
+  {
+    "id": "powershell-mastering-powershell-scripting",
+    "title": "Mastering PowerShell Scripting",
+    "author": "Chris Dent",
+    "language": "powershell",
+    "category": "intermediate",
+    "edition": "5th Edition",
+    "driveUrl": "https://www.amazon.com/dp/1805120271",
+    "coverImage": "https://m.media-amazon.com/images/P/1805120271.01.L.jpg"
+  },
+  {
+    "id": "powershell-practical-automation-with-powershell-effective-scripting-from-the-console-to-the",
+    "title": "Practical Automation with PowerShell: Effective scripting from the console to the cloud",
+    "author": "Matthew Dowst",
+    "language": "powershell",
+    "category": "specialized",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.manning.com/books/practical-automation-with-powershell",
+    "coverImage": "https://images.manning.com/360/480/resize/book/b/4dbc39a-0992-42fe-b86d-1f4db19f47a5/Dowst-HI.png"
+  },
+  {
+    "id": "powershell-powershell-pocket-reference",
+    "title": "PowerShell Pocket Reference",
+    "author": "Lee Holmes",
+    "language": "powershell",
+    "category": "references",
+    "edition": "3rd Edition",
+    "driveUrl": "https://www.amazon.com/dp/1098101677",
+    "coverImage": "https://m.media-amazon.com/images/P/1098101677.01.L.jpg"
   },
   {
     "id": "zig-zig-language-reference",
@@ -6570,6 +7880,26 @@
     "coverImage": "/covers/reference.svg"
   },
   {
+    "id": "zig-systems-programming-with-zig-build-real-tools-with-no-hidden-cost",
+    "title": "Systems Programming with Zig: Build Real Tools with No Hidden Cost",
+    "author": "Mihalis Tsoukalos",
+    "language": "zig",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1807426432",
+    "coverImage": "https://m.media-amazon.com/images/I/710O1BJJlHL._SL1500_.jpg"
+  },
+  {
+    "id": "zig-learn-zig-over-rust-and-c",
+    "title": "Learn Zig over Rust and C++",
+    "author": "Annie Cal",
+    "language": "zig",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://leanpub.com/zig-rust-systemprogramming",
+    "coverImage": "https://d2sofvawe08yqg.cloudfront.net/zig-rust-systemprogramming/s_hero2x?1781014080"
+  },
+  {
     "id": "solidity-mastering-ethereum",
     "title": "Mastering Ethereum",
     "author": "Andreas M. Antonopoulos, Gavin Wood",
@@ -6678,6 +8008,46 @@
     "edition": "Online Resource",
     "driveUrl": "https://ethereum.org/developers/docs/",
     "coverImage": "/covers/reference.svg"
+  },
+  {
+    "id": "solidity-solidity-programming-essentials",
+    "title": "Solidity Programming Essentials",
+    "author": "Ritesh Modi",
+    "language": "solidity",
+    "category": "intermediate",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.amazon.com/dp/1803231181",
+    "coverImage": "https://m.media-amazon.com/images/P/1803231181.01.L.jpg"
+  },
+  {
+    "id": "solidity-introducing-ethereum-and-solidity-foundations-of-cryptocurrency-and-blockchain-p",
+    "title": "Introducing Ethereum and Solidity: Foundations of Cryptocurrency and Blockchain Programming for Beginners",
+    "author": "Chris Dannen",
+    "language": "solidity",
+    "category": "beginner",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1484225341",
+    "coverImage": "https://m.media-amazon.com/images/P/1484225341.01.L.jpg"
+  },
+  {
+    "id": "solidity-learn-ethereum-build-your-own-decentralized-applications-with-ethereum-and-smart",
+    "title": "Learn Ethereum: Build your own decentralized applications with Ethereum and smart contracts",
+    "author": "Xun (Brian) Wu, Zhihong Zou, Dongying Song",
+    "language": "solidity",
+    "category": "intermediate",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.amazon.com/dp/1804616516",
+    "coverImage": "https://m.media-amazon.com/images/P/1804616516.01.L.jpg"
+  },
+  {
+    "id": "solidity-ethereum-for-web-developers-learn-to-build-web-applications-on-top-of-the-ethere",
+    "title": "Ethereum for Web Developers: Learn to Build Web Applications on top of the Ethereum Blockchain",
+    "author": "Santiago Palladino",
+    "language": "solidity",
+    "category": "specialized",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1484252772",
+    "coverImage": "https://m.media-amazon.com/images/P/1484252772.01.L.jpg"
   },
   {
     "id": "perl-learning-perl",
@@ -6790,6 +8160,46 @@
     "coverImage": "/covers/reference.svg"
   },
   {
+    "id": "perl-perl-cookbook",
+    "title": "Perl Cookbook",
+    "author": "Tom Christiansen, Nathan Torkington",
+    "language": "perl",
+    "category": "intermediate",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.oreilly.com/library/view/perl-cookbook-2nd/0596003137/",
+    "coverImage": "https://m.media-amazon.com/images/P/0596003137.01.L.jpg"
+  },
+  {
+    "id": "perl-perl-best-practices",
+    "title": "Perl Best Practices",
+    "author": "Damian Conway",
+    "language": "perl",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.oreilly.com/library/view/perl-best-practices/0596001738/",
+    "coverImage": "https://m.media-amazon.com/images/P/0596001738.01.L.jpg"
+  },
+  {
+    "id": "perl-effective-perl-programming-ways-to-write-better-more-idiomatic-perl",
+    "title": "Effective Perl Programming: Ways to Write Better, More Idiomatic Perl",
+    "author": "Joseph N. Hall, Joshua A. McAdams, brian d foy",
+    "language": "perl",
+    "category": "intermediate",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.amazon.com/dp/0321496949",
+    "coverImage": "https://m.media-amazon.com/images/P/0321496949.01.L.jpg"
+  },
+  {
+    "id": "perl-perl-one-liners-130-programs-that-get-things-done",
+    "title": "Perl One-Liners: 130 Programs That Get Things Done",
+    "author": "Peteris Krumins",
+    "language": "perl",
+    "category": "beginner",
+    "edition": "1st Edition",
+    "driveUrl": "https://nostarch.com/perloneliners",
+    "coverImage": "https://m.media-amazon.com/images/P/159327520X.01.L.jpg"
+  },
+  {
     "id": "fortran-modern-fortran-explained",
     "title": "Modern Fortran Explained",
     "author": "Michael Metcalf, John Reid, Malcolm Cohen",
@@ -6898,6 +8308,46 @@
     "edition": "Online Resource",
     "driveUrl": "https://fortran-lang.org/learn/",
     "coverImage": "/covers/reference.svg"
+  },
+  {
+    "id": "fortran-numerical-recipes-in-fortran-77-the-art-of-scientific-computing",
+    "title": "Numerical Recipes in Fortran 77: The Art of Scientific Computing",
+    "author": "William H. Press, Saul A. Teukolsky, William T. Vetterling, Brian P. Flannery",
+    "language": "fortran",
+    "category": "specialized",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.amazon.com/dp/052143064X",
+    "coverImage": "https://m.media-amazon.com/images/P/052143064X.01.L.jpg"
+  },
+  {
+    "id": "fortran-guide-to-fortran-2008-programming",
+    "title": "Guide to Fortran 2008 Programming",
+    "author": "Walter S. Brainerd",
+    "language": "fortran",
+    "category": "intermediate",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.amazon.com/dp/1447167589",
+    "coverImage": "https://m.media-amazon.com/images/P/1447167589.01.L.jpg"
+  },
+  {
+    "id": "fortran-scientific-software-design-the-object-oriented-way",
+    "title": "Scientific Software Design: The Object-Oriented Way",
+    "author": "Damian Rouson, Jim Xia, Xiaofeng Xu",
+    "language": "fortran",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/0521888131",
+    "coverImage": "https://m.media-amazon.com/images/P/0521888131.01.L.jpg"
+  },
+  {
+    "id": "fortran-object-oriented-programming-via-fortran-90-95",
+    "title": "Object-Oriented Programming via Fortran 90/95",
+    "author": "Ed Akin",
+    "language": "fortran",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/0521524083",
+    "coverImage": "https://m.media-amazon.com/images/P/0521524083.01.L.jpg"
   },
   {
     "id": "objectivec-programming-in-objective-c",
@@ -7010,6 +8460,56 @@
     "coverImage": "/covers/reference.svg"
   },
   {
+    "id": "objectivec-objective-c-fundamentals",
+    "title": "Objective-C Fundamentals",
+    "author": "Christopher K. Fairbairn, Collin Ruffenach, Johannes Fahrenkrug",
+    "language": "objectivec",
+    "category": "beginner",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.manning.com/books/objective-c-fundamentals",
+    "coverImage": "https://images.manning.com/360/480/resize/book/b/27a2123-39d6-4272-a61d-bc1544a497fe/fairbairn.png"
+  },
+  {
+    "id": "objectivec-objective-c-phrasebook",
+    "title": "Objective-C Phrasebook",
+    "author": "David Chisnall",
+    "language": "objectivec",
+    "category": "intermediate",
+    "edition": "2nd Edition",
+    "driveUrl": "https://www.amazon.com/dp/0321813758",
+    "coverImage": "https://m.media-amazon.com/images/P/0321813758.01.L.jpg"
+  },
+  {
+    "id": "objectivec-cocoa-design-patterns",
+    "title": "Cocoa Design Patterns",
+    "author": "Erik M. Buck, Donald A. Yacktman",
+    "language": "objectivec",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/0321535022",
+    "coverImage": "https://m.media-amazon.com/images/P/0321535022.01.L.jpg"
+  },
+  {
+    "id": "objectivec-pro-objective-c",
+    "title": "Pro Objective-C",
+    "author": "Keith Lee",
+    "language": "objectivec",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/143025050X",
+    "coverImage": "https://m.media-amazon.com/images/P/143025050X.01.L.jpg"
+  },
+  {
+    "id": "objectivec-objective-c-pocket-reference",
+    "title": "Objective-C Pocket Reference",
+    "author": "Andrew M. Duncan",
+    "language": "objectivec",
+    "category": "references",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.oreilly.com/library/view/objective-c-pocket-reference/0596004230/",
+    "coverImage": "https://m.media-amazon.com/images/P/0596004230.01.L.jpg"
+  },
+  {
     "id": "clojure-clojure-for-the-brave-and-true",
     "title": "Clojure for the Brave and True",
     "author": "Daniel Higginbotham",
@@ -7118,5 +8618,65 @@
     "edition": "Online Resource",
     "driveUrl": "https://clojuredocs.org/",
     "coverImage": "/covers/reference.svg"
+  },
+  {
+    "id": "clojure-programming-clojure",
+    "title": "Programming Clojure",
+    "author": "Alex Miller, Stuart Halloway, Aaron Bedra",
+    "language": "clojure",
+    "category": "beginner",
+    "edition": "3rd Edition",
+    "driveUrl": "https://www.amazon.com/dp/1680502468",
+    "coverImage": "https://m.media-amazon.com/images/P/1680502468.01.L.jpg"
+  },
+  {
+    "id": "clojure-getting-clojure-build-your-functional-skills-one-idea-at-a-time",
+    "title": "Getting Clojure: Build Your Functional Skills One Idea at a Time",
+    "author": "Russ Olsen",
+    "language": "clojure",
+    "category": "beginner",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1680503006",
+    "coverImage": "https://m.media-amazon.com/images/P/1680503006.01.L.jpg"
+  },
+  {
+    "id": "clojure-clojure-applied-from-practice-to-practitioner",
+    "title": "Clojure Applied: From Practice to Practitioner",
+    "author": "Ben Vandgrift, Alex Miller",
+    "language": "clojure",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1680500740",
+    "coverImage": "https://m.media-amazon.com/images/P/1680500740.01.L.jpg"
+  },
+  {
+    "id": "clojure-mastering-clojure-macros-write-cleaner-faster-smarter-code",
+    "title": "Mastering Clojure Macros: Write Cleaner, Faster, Smarter Code",
+    "author": "Colin Jones",
+    "language": "clojure",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1941222226",
+    "coverImage": "https://m.media-amazon.com/images/P/1941222226.01.L.jpg"
+  },
+  {
+    "id": "clojure-clojure-cookbook-recipes-for-functional-programming",
+    "title": "Clojure Cookbook: Recipes for Functional Programming",
+    "author": "Luke VanderHart, Ryan Neufeld",
+    "language": "clojure",
+    "category": "intermediate",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/1449366171",
+    "coverImage": "https://m.media-amazon.com/images/P/1449366171.01.L.jpg"
+  },
+  {
+    "id": "clojure-elements-of-clojure",
+    "title": "Elements of Clojure",
+    "author": "Zachary Tellman",
+    "language": "clojure",
+    "category": "advanced",
+    "edition": "1st Edition",
+    "driveUrl": "https://www.amazon.com/dp/0359360580",
+    "coverImage": "https://m.media-amazon.com/images/P/0359360580.01.L.jpg"
   }
 ]
