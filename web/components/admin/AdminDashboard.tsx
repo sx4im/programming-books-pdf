@@ -123,6 +123,13 @@ export function AdminDashboard({
     };
   }, [books]);
 
+  useEffect(() => {
+    if (quickFilter === "missing-cover" && counts.missingCover === 0) {
+      setQuickFilter("all");
+      setVisibleLimit(PAGE_SIZE);
+    }
+  }, [quickFilter, counts.missingCover]);
+
   const filteredBooks = useMemo(() => {
     const q = query.trim().toLowerCase();
     return books.filter((book) => {
@@ -336,18 +343,20 @@ export function AdminDashboard({
           >
             Missing PDF ({counts.missingPdf})
           </button>
-          <button
-            type="button"
-            className={
-              quickFilter === "missing-cover"
-                ? styles.quickTabActive
-                : styles.quickTab
-            }
-            aria-pressed={quickFilter === "missing-cover"}
-            onClick={() => updateQuickFilter("missing-cover")}
-          >
-            Missing cover ({counts.missingCover})
-          </button>
+          {counts.missingCover > 0 ? (
+            <button
+              type="button"
+              className={
+                quickFilter === "missing-cover"
+                  ? styles.quickTabActive
+                  : styles.quickTab
+              }
+              aria-pressed={quickFilter === "missing-cover"}
+              onClick={() => updateQuickFilter("missing-cover")}
+            >
+              Missing cover ({counts.missingCover})
+            </button>
+          ) : null}
         </div>
 
         <section className={styles.toolbar} aria-label="Search and filter books">

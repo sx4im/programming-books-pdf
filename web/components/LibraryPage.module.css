@@ -116,9 +116,12 @@
 .chipActive,
 .reset {
   appearance: none;
-  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
   padding: 0 12px;
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-md);
   border: 1px solid var(--hairline);
   background: var(--canvas);
   color: var(--body);

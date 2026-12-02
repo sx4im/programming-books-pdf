@@ -73,7 +73,7 @@
   align-items: center;
   min-height: 22px;
   padding: 0 8px;
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-md);
   font-size: 11px;
   font-weight: 500;
   line-height: 1;
@@ -240,10 +240,11 @@
   appearance: none;
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 6px;
-  min-height: 34px;
+  height: 34px;
   padding: 0 12px;
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-md);
   border: 1px solid var(--hairline);
   background: var(--canvas);
   color: var(--body);
@@ -431,9 +432,12 @@
 .catBtn,
 .catBtnActive {
   appearance: none;
-  min-height: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 32px;
   padding: 0 10px;
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-md);
   border: 1px solid var(--hairline);
   background: var(--surface);
   color: var(--body);
@@ -470,7 +474,10 @@
 
 .resetBtn {
   appearance: none;
-  height: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 32px;
   padding: 0 10px;
   border-radius: var(--radius-md);
   border: 1px solid var(--hairline-strong);
@@ -561,7 +568,7 @@
   align-items: center;
   min-height: 20px;
   padding: 0 7px;
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-md);
   font-size: 11px;
   font-weight: 500;
   line-height: 1;
@@ -627,7 +634,7 @@
   align-items: center;
   min-height: 22px;
   padding: 0 8px;
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-md);
   font-size: 11px;
   font-weight: 500;
   line-height: 1;
@@ -858,7 +865,14 @@
   margin-top: 6px;
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 8px;
+}
+
+.emptyActions .resetBtn {
+  height: 36px;
+  padding: 0 12px;
+  font-size: 13px;
 }
 
 .pagination {

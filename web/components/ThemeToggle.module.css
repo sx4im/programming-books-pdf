@@ -3,23 +3,27 @@
   align-items: center;
   gap: 2px;
   padding: 2px;
+  height: 36px;
   border: 1px solid var(--hairline);
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-md);
   background: var(--surface-raised);
 }
 
 .btn,
 .active {
   appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   border: 0;
   background: transparent;
   color: var(--muted);
   font-size: 13px;
   font-weight: 500;
   line-height: 1;
-  height: 28px;
+  height: 30px;
   padding: 0 8px;
-  border-radius: var(--radius-pill);
+  border-radius: 4px;
   cursor: pointer;
 }
 

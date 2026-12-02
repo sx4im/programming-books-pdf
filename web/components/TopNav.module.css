@@ -74,7 +74,7 @@
   display: none;
   align-items: center;
   justify-content: center;
-  height: var(--control-h);
+  height: 36px;
   padding: 0 14px;
   border-radius: var(--radius-md);
   background: var(--inverse);
