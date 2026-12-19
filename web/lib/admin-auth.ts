@@ -34,7 +34,7 @@ type AdminConfig = {
   passwordHash: ParsedScrypt | null;
   passwordPlain: string | null;
   passwordMaterial: string;
-  secret: string;
+  signingKey: Buffer;
   fingerprint: string;
 };
 
@@ -132,12 +132,17 @@ function getAdminConfig(): AdminConfig | null {
     .digest("hex")
     .slice(0, 16);
 
+  // Purpose-bound key: the secret may be shared with the star gate (STAR_GATE_SECRET fallback).
+  const signingKey = createHmac("sha256", secret)
+    .update("admin-session-v1")
+    .digest();
+
   return {
     username,
     passwordHash,
     passwordPlain,
     passwordMaterial,
-    secret,
+    signingKey,
     fingerprint,
   };
 }
@@ -185,7 +190,7 @@ export function getConfiguredAdminUsername(): string | null {
   return getAdminConfig()?.username ?? null;
 }
 
-function signTokenPayload(payload: object, secret: string): string {
+function signTokenPayload(payload: object, secret: Buffer): string {
   const encoded = Buffer.from(JSON.stringify(payload), "utf8").toString(
     "base64url",
   );
@@ -197,7 +202,7 @@ function signTokenPayload(payload: object, secret: string): string {
 
 function verifyTokenPayload(
   token: string | undefined | null,
-  secret: string,
+  secret: Buffer,
 ): Record<string, unknown> | null {
   if (!token) return null;
   const parts = token.split(".");
@@ -242,7 +247,7 @@ export function createAdminSessionToken(
     v: config.fingerprint,
   };
 
-  return signTokenPayload(payload, config.secret);
+  return signTokenPayload(payload, config.signingKey);
 }
 
 export function verifyAdminSessionToken(
@@ -252,7 +257,7 @@ export function verifyAdminSessionToken(
   const config = getAdminConfig();
   if (!config || !token) return null;
 
-  const payload = verifyTokenPayload(token, config.secret) as
+  const payload = verifyTokenPayload(token, config.signingKey) as
     | Partial<SessionPayload>
     | null;
   if (!payload) return null;
@@ -392,7 +397,7 @@ export function createLockoutToken(
     m: machineFp.slice(0, 48),
   };
 
-  return signTokenPayload(payload, config.secret);
+  return signTokenPayload(payload, config.signingKey);
 }
 
 export function verifyLockoutToken(
@@ -402,7 +407,7 @@ export function verifyLockoutToken(
   const config = getAdminConfig();
   if (!config || !token) return null;
 
-  const payload = verifyTokenPayload(token, config.secret) as
+  const payload = verifyTokenPayload(token, config.signingKey) as
     | Partial<LockoutPayload>
     | null;
   if (!payload) return null;

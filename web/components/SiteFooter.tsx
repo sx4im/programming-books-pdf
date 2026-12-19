@@ -1,6 +1,7 @@
 import { useId } from "react";
 import Link from "next/link";
 import { REQUEST_BOOK_EMAIL } from "../lib/contact";
+import { LANGUAGES } from "../data/languages";
 import { BrandLogo } from "./BrandLogo";
 import styles from "./SiteFooter.module.css";
 
@@ -50,7 +51,7 @@ export function SiteFooter() {
               </span>
             </Link>
             <p className={styles.tagline}>
-              A free directory of programming books across 32 languages,
+              A free directory of programming books across {LANGUAGES.length} languages,
               organized from beginner to advanced.
             </p>
           </div>

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 import assert from "node:assert/strict";
-import { randomBytes, scryptSync } from "node:crypto";
+import { createHmac, randomBytes, scryptSync } from "node:crypto";
 import { existsSync, readFileSync } from "node:fs";
 import { registerHooks } from "node:module";
 import { performance } from "node:perf_hooks";
@@ -69,6 +69,8 @@ const nextHeadersStub = await import("next/headers");
 const auth = await import("../lib/admin-auth.ts");
 const publicBooks = await import("../lib/public-books.ts");
 const validation = await import("../lib/book-validation.ts");
+const starAccess = await import("../lib/star-access.ts");
+const httpBody = await import("../lib/http-body.ts");
 
 const ENV_KEYS = [
   "NODE_ENV",
@@ -78,6 +80,8 @@ const ENV_KEYS = [
   "ADMIN_PASSWORD",
   "ADMIN_SESSION_SECRET",
   "STAR_GATE_SECRET",
+  "ACCESS_SECRET",
+  "GITHUB_TOKEN",
 ];
 
 function applyEnv(vars) {
@@ -642,5 +646,63 @@ const ids = new Set(["python-clean-code", "python-clean-code-2", "python-book"])
 assert.equal(validation.generateBookId("python", "Clean Code", ids), "python-clean-code-3");
 assert.equal(validation.generateBookId("python", "???", ids), "python-book-2");
 assert.equal(validation.generateBookId("rust", "Programming Rust!", ids), "rust-programming-rust");
+
+// 10. Signing keys are purpose-bound: a token HMAC'd with the raw secret is rejected.
+withEnv(baseEnv, () => {
+  const now = Math.floor(Date.now() / 1000);
+  const issued = auth.createAdminSessionToken("admin", now);
+  const [encoded] = issued.split(".");
+  const rawSig = createHmac("sha256", STRONG_SECRET)
+    .update(encoded, "utf8")
+    .digest("base64url");
+  assert.equal(auth.verifyAdminSessionToken(`${encoded}.${rawSig}`, now + 1), null);
+  assert.deepEqual(auth.verifyAdminSessionToken(issued, now + 1), {
+    username: "admin",
+  });
+});
+
+// 11. Star-gate tokens fail closed in production without a real secret.
+withEnv({ NODE_ENV: "production" }, () => {
+  assert.throws(() => starAccess.createAccessToken("octocat"), starAccess.StarGateConfigError);
+  const forged = (() => {
+    const exp = Math.floor(Date.now() / 1000) + 60;
+    const body = `octocat.${exp}`;
+    const devKey = createHmac("sha256", "dev-star-gate-secret-change-me")
+      .update("star-gate-access-v1")
+      .digest();
+    return `${body}.${createHmac("sha256", devKey).update(body).digest("base64url")}`;
+  })();
+  assert.equal(starAccess.verifyAccessToken(forged), null);
+});
+withEnv({ NODE_ENV: "production", STAR_GATE_SECRET: STRONG_SECRET }, () => {
+  const t = starAccess.createAccessToken("OctoCat");
+  assert.deepEqual(starAccess.verifyAccessToken(t), { username: "octocat" });
+  const [user, exp] = t.split(".");
+  const rawSig = createHmac("sha256", STRONG_SECRET)
+    .update(`${user}.${exp}`)
+    .digest("base64url");
+  assert.equal(starAccess.verifyAccessToken(`${user}.${exp}.${rawSig}`), null);
+});
+
+// 12. JSON bodies are capped.
+{
+  const small = await httpBody.readJsonWithLimit(
+    new Request("http://x/", { method: "POST", body: JSON.stringify({ a: 1 }) }),
+    1024,
+  );
+  assert.deepEqual(small, { ok: true, data: { a: 1 } });
+  const big = await httpBody.readJsonWithLimit(
+    new Request("http://x/", { method: "POST", body: JSON.stringify({ a: "x".repeat(5000) }) }),
+    1024,
+  );
+  assert.equal(big.ok, false);
+  assert.equal(big.status, 413);
+  const bad = await httpBody.readJsonWithLimit(
+    new Request("http://x/", { method: "POST", body: "{nope" }),
+    1024,
+  );
+  assert.equal(bad.ok, false);
+  assert.equal(bad.status, 400);
+}
 
 console.log("OK: all admin-auth and book-validation assertions passed.");

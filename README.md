@@ -6,7 +6,7 @@ Curated **programming books** and ebooks for **32 languages** — Python, JavaSc
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Languages](https://img.shields.io/badge/Languages-32-blue)](#languages)
-[![Books](https://img.shields.io/badge/Books-700%2B-9cf)](https://freecodebooks.vercel.app/library)
+[![Books](https://img.shields.io/badge/Books-850%2B-9cf)](https://freecodebooks.vercel.app/library)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![CI: Markdown](https://github.com/sx4im/programming-books-pdf/actions/workflows/markdown-lint.yml/badge.svg)](https://github.com/sx4im/programming-books-pdf/actions/workflows/markdown-lint.yml)
 [![CI: Book links](https://github.com/sx4im/programming-books-pdf/actions/workflows/validate-book-links.yml/badge.svg)](https://github.com/sx4im/programming-books-pdf/actions/workflows/validate-book-links.yml)
@@ -83,7 +83,7 @@ Objective-C ... 11    Clojure ....... 11
 Developers searching for **programming books**, **coding ebooks**, and **language-specific reading lists** often land on scattered links. This project is a single, maintained catalog with a **searchable web library**:
 
 - **32 programming languages** with beginner → advanced paths
-- **700+ curated titles**
+- **850+ curated titles**
 - **Website-first reading** — browse and open books at [freecodebooks.vercel.app](https://freecodebooks.vercel.app/)
 - Clear contribution flow: suggest a title; maintainers add it to the library
 
@@ -193,12 +193,12 @@ Star the project if you use it:
 
 Know someone learning to code? Help them find this library:
 
-- [Share on X (Twitter)](https://twitter.com/intent/tweet?text=Free%20programming%20books%20library%3A%20700%2B%20books%20across%2032%20languages&url=https%3A%2F%2Fgithub.com%2Fsx4im%2Fprogramming-books-pdf)
+- [Share on X (Twitter)](https://twitter.com/intent/tweet?text=Free%20programming%20books%20library%3A%20850%2B%20books%20across%2032%20languages&url=https%3A%2F%2Fgithub.com%2Fsx4im%2Fprogramming-books-pdf)
 - [Share on LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fsx4im%2Fprogramming-books-pdf)
 - [Share on Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgithub.com%2Fsx4im%2Fprogramming-books-pdf)
-- [Share on Telegram](https://t.me/share/url?url=https%3A%2F%2Fgithub.com%2Fsx4im%2Fprogramming-books-pdf&text=Free%20programming%20books%20library%3A%20700%2B%20books%20across%2032%20languages)
-- [Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fgithub.com%2Fsx4im%2Fprogramming-books-pdf&title=Free%20programming%20books%20library%3A%20700%2B%20books%20across%2032%20languages)
-- [Share on WhatsApp](https://wa.me/?text=Free%20programming%20books%20library%3A%20700%2B%20books%20across%2032%20languages%20https%3A%2F%2Fgithub.com%2Fsx4im%2Fprogramming-books-pdf)
+- [Share on Telegram](https://t.me/share/url?url=https%3A%2F%2Fgithub.com%2Fsx4im%2Fprogramming-books-pdf&text=Free%20programming%20books%20library%3A%20850%2B%20books%20across%2032%20languages)
+- [Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fgithub.com%2Fsx4im%2Fprogramming-books-pdf&title=Free%20programming%20books%20library%3A%20850%2B%20books%20across%2032%20languages)
+- [Share on WhatsApp](https://wa.me/?text=Free%20programming%20books%20library%3A%20850%2B%20books%20across%2032%20languages%20https%3A%2F%2Fgithub.com%2Fsx4im%2Fprogramming-books-pdf)
 
 ## License
 

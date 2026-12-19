@@ -70,7 +70,7 @@ export function BookCard({ book }: Props) {
   return (
     <article className={styles.card}>
       <div className={styles.coverWrap}>
-        <BookCover src={coverSrc} title={book.title} />
+        <BookCover src={coverSrc} title={book.title} author={book.author?.trim()} />
       </div>
 
       <div className={styles.meta}>

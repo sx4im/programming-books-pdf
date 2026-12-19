@@ -1,18 +1,25 @@
 import type { Metadata } from "next";
 import { GeistSans } from "geist/font/sans";
 import { GeistMono } from "geist/font/mono";
+import {
+  BOOK_COUNT,
+  LANGUAGE_COUNT,
+  SITE_NAME,
+  SITE_URL as siteUrl,
+  jsonLdHtml,
+  ogImage,
+} from "../lib/site";
 import "./globals.css";
 
-const siteUrl = "https://freecodebooks.vercel.app";
+const defaultTitle = `${SITE_NAME} | ${BOOK_COUNT} Books in ${LANGUAGE_COUNT} Languages, Beginner to Advanced`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Programming Books | 32 Languages, Beginner to Advanced",
-    template: "%s · Programming Books",
+    default: defaultTitle,
+    template: `%s · ${SITE_NAME}`,
   },
-  description:
-    "Browse 700+ programming books for Python, JavaScript, Java, Rust, Go, and more. Search by title or author, filter by level, and read online.",
+  description: `Browse ${BOOK_COUNT} programming books for Python, JavaScript, Java, Rust, Go, and ${LANGUAGE_COUNT - 5} more languages. Search by title or author, filter by level, and read online.`,
   keywords: [
     "programming books",
     "programming ebooks",
@@ -24,34 +31,22 @@ export const metadata: Metadata = {
     "golang books",
     "developer learning resources",
   ],
-  authors: [{ name: "Programming Books" }],
-  creator: "Programming Books",
+  authors: [{ name: SITE_NAME }],
+  creator: SITE_NAME,
   openGraph: {
     type: "website",
     url: siteUrl,
-    title: "Programming Books | 32 Languages, Beginner to Advanced",
-    description:
-      "Searchable library of programming books by language and skill level. Python, JavaScript, Java, Rust, Go, and more.",
-    siteName: "Programming Books",
+    title: defaultTitle,
+    description: `Searchable library of ${BOOK_COUNT} programming books by language and skill level. Python, JavaScript, Java, Rust, Go, and more.`,
+    siteName: SITE_NAME,
     locale: "en_US",
-    images: [
-      {
-        url: "/og.png",
-        width: 1200,
-        height: 630,
-        alt: "Programming Books: 700+ titles across 32 languages",
-      },
-    ],
+    images: [ogImage()],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Programming Books",
-    description:
-      "Programming books across 32 languages, from beginner to advanced.",
-    images: ["/og.png"],
-  },
-  alternates: {
-    canonical: siteUrl,
+    title: SITE_NAME,
+    description: `${BOOK_COUNT} programming books across ${LANGUAGE_COUNT} languages, from beginner to advanced.`,
+    images: [ogImage()],
   },
   verification: {
     google: "hjrmhXsKGT3OPqZQeaH8hOVoX2kYTlUlvowz-CJBGzY",
@@ -66,26 +61,18 @@ const jsonLd = {
       "@type": "WebSite",
       "@id": `${siteUrl}/#website`,
       url: siteUrl,
-      name: "Programming Books",
-      description:
-        "Programming books for 32 languages with a searchable web library.",
+      name: SITE_NAME,
+      description: `${BOOK_COUNT} programming books for ${LANGUAGE_COUNT} languages with a searchable web library.`,
+      inLanguage: "en",
       publisher: { "@id": `${siteUrl}/#organization` },
     },
     {
       "@type": "Organization",
       "@id": `${siteUrl}/#organization`,
-      name: "Programming Books",
+      name: SITE_NAME,
       url: siteUrl,
+      logo: `${siteUrl}/logo.svg`,
       sameAs: ["https://github.com/sx4im/programming-books-pdf"],
-    },
-    {
-      "@type": "CollectionPage",
-      "@id": `${siteUrl}/library#collection`,
-      url: `${siteUrl}/library`,
-      name: "Programming Books library",
-      description:
-        "Browse programming books by language, filter by skill level, and search by title.",
-      isPartOf: { "@id": `${siteUrl}/#website` },
     },
   ],
 };
@@ -109,7 +96,7 @@ export default function RootLayout({
       <body>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLd) }}
         />
         {children}
       </body>

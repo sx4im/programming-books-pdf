@@ -3,10 +3,9 @@ import { notFound } from "next/navigation";
 import { getAllBooks } from "../../../lib/books-server";
 import { toPublicBooks } from "../../../lib/public-books";
 import { coverSrcForBook } from "../../../lib/covers";
+import { jsonLdHtml, ogImage, SITE_NAME, SITE_URL as siteUrl } from "../../../lib/site";
 import { LANGUAGES } from "../../../data/languages";
 import { LibraryPage } from "../../../components/LibraryPage";
-
-const siteUrl = "https://freecodebooks.vercel.app";
 
 type Params = { params: Promise<{ lang: string }> };
 
@@ -33,14 +32,23 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     .map((b) => b.title.split(":")[0])
     .join(", ");
   const title = `${language.label} Programming Books (${books.length} Books, Beginner to Advanced)`;
-  const description = `${books.length} ${language.label} books (${language.blurb}): ${famous} and more. Filter by skill level, search by title or author, and read on Programming Books.`;
+  const description = `${books.length} ${language.label} programming books from beginner to advanced, including ${famous}. Filter by skill level and search by title or author.`;
   const url = `${siteUrl}/library/${language.id}`;
+  const image = { ...ogImage(), alt: `${language.label} programming books on ${SITE_NAME}` };
   return {
     title: { absolute: title },
     description,
     alternates: { canonical: url },
-    openGraph: { type: "website", url, title, description, images: ["/og.png"] },
-    twitter: { card: "summary_large_image", title, description, images: ["/og.png"] },
+    openGraph: {
+      type: "website",
+      url,
+      title,
+      description,
+      siteName: SITE_NAME,
+      locale: "en_US",
+      images: [image],
+    },
+    twitter: { card: "summary_large_image", title, description, images: [image] },
   };
 }
 
@@ -58,6 +66,7 @@ export default async function LanguageLibraryRoute({ params }: Params) {
         "@id": `${url}#collection`,
         url,
         name: `${language.label} programming books`,
+        description: `${books.length} ${language.label} books (${language.blurb}), from beginner to advanced.`,
         isPartOf: { "@id": `${siteUrl}/#website` },
         mainEntity: {
           "@type": "ItemList",
@@ -96,7 +105,7 @@ export default async function LanguageLibraryRoute({ params }: Params) {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+        dangerouslySetInnerHTML={{ __html: jsonLdHtml(jsonLd) }}
       />
       <LibraryPage language={language} books={toPublicBooks(books)} />
     </>

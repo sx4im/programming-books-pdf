@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { getAdminSession, verifySameOrigin } from "./admin-auth";
 import { BookStorageError } from "./books-server";
+import { readJsonWithLimit } from "./http-body";
 
 export function adminJson(
   body: unknown,
@@ -42,17 +43,17 @@ export async function requireAdminApi(
   return { ok: true, username: session.username };
 }
 
+const ADMIN_MAX_BODY_BYTES = 16 * 1024;
+
 export async function readJsonBody(
   req: Request,
 ): Promise<{ ok: true; data: unknown } | { ok: false; res: NextResponse }> {
-  try {
-    return { ok: true, data: await req.json() };
-  } catch {
-    return {
-      ok: false,
-      res: adminJson({ ok: false, error: "Invalid JSON body." }, { status: 400 }),
-    };
-  }
+  const parsed = await readJsonWithLimit(req, ADMIN_MAX_BODY_BYTES);
+  if (parsed.ok) return parsed;
+  return {
+    ok: false,
+    res: adminJson({ ok: false, error: parsed.error }, { status: parsed.status }),
+  };
 }
 
 export function adminStorageErrorResponse(err: unknown): NextResponse {
