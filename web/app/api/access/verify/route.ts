@@ -5,8 +5,10 @@ import {
   accessCookieOptions,
   createAccessToken,
   normalizeGithubUsername,
+  StarGateConfigError,
 } from "../../../../lib/star-access";
 import { STAR_REPO } from "../../../../lib/repo";
+import { readJsonWithLimit } from "../../../../lib/http-body";
 
 export const runtime = "nodejs";
 
@@ -40,15 +42,14 @@ export async function POST(req: Request) {
     );
   }
 
-  let body: unknown;
-  try {
-    body = await req.json();
-  } catch {
+  const parsed = await readJsonWithLimit(req, 2 * 1024);
+  if (!parsed.ok) {
     return NextResponse.json(
-      { ok: false, error: "Invalid JSON body." },
-      { status: 400 },
+      { ok: false, error: parsed.error },
+      { status: parsed.status },
     );
   }
+  const body = parsed.data;
 
   const usernameRaw =
     typeof body === "object" &&
@@ -90,7 +91,15 @@ export async function POST(req: Request) {
     );
   }
 
-  const token = createAccessToken(username);
+  let token: string;
+  try {
+    token = createAccessToken(username);
+  } catch (err) {
+    if (err instanceof StarGateConfigError) {
+      return NextResponse.json({ ok: false, error: err.message }, { status: 503 });
+    }
+    throw err;
+  }
   const res = NextResponse.json({
     ok: true,
     starred: true,
