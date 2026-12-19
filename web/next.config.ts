@@ -31,7 +31,6 @@ const ADMIN_CSP = [
   "base-uri 'self'",
   "form-action 'self'",
   "object-src 'none'",
-  ...(isDev ? [] : ["upgrade-insecure-requests"]),
 ].join("; ");
 
 const ADMIN_SECURITY_HEADERS = [
