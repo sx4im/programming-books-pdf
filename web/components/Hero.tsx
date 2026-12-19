@@ -16,7 +16,7 @@ export function Hero({ bookCount, languageCount }: HeroProps) {
           Programming books for {languageCount} languages.
         </h1>
         <p className={styles.sub}>
-          {bookCount}+ programming books from beginner to advanced across Python,
+          {bookCount} programming books from beginner to advanced across Python,
           JavaScript, Java, C++, Rust, Go, and more. Search for a title below or
           pick a language shelf.
         </p>

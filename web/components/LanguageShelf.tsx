@@ -8,16 +8,19 @@ type Props = {
   languages: LanguageMeta[];
   counts: Record<string, number>;
   selected?: string | null;
+  /** Renders the heading as the page's h1 with this text. */
+  pageTitle?: string;
 };
 
-export function LanguageShelf({ languages, counts, selected }: Props) {
+export function LanguageShelf({ languages, counts, selected, pageTitle }: Props) {
+  const Heading = pageTitle ? "h1" : "h2";
   return (
     <section className={styles.section} id="languages" aria-labelledby="lang-title">
       <div className="container">
         <div className={styles.header}>
-          <h2 id="lang-title" className={styles.title}>
-            Language shelves
-          </h2>
+          <Heading id="lang-title" className={styles.title}>
+            {pageTitle ?? "Language shelves"}
+          </Heading>
           <p className={styles.sub}>
             Pick a language to browse its shelf, filter by skill level, and search within that language.
           </p>

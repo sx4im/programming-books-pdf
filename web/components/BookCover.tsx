@@ -6,9 +6,10 @@ import styles from "./BookCard.module.css";
 type Props = {
   src: string;
   title: string;
+  author?: string;
 };
 
-export function BookCover({ src, title }: Props) {
+export function BookCover({ src, title, author }: Props) {
   const isLocalAsset = src.startsWith("/");
   const [status, setStatus] = useState<"loading" | "loaded" | "error">(
     isLocalAsset ? "loaded" : "loading",
@@ -42,7 +43,9 @@ export function BookCover({ src, title }: Props) {
           wide ? styles.coverContain : "",
         ].join(" ")}
         src={src}
-        alt={`Cover for ${title}`}
+        alt={author ? `Cover of ${title} by ${author}` : `Cover of ${title}`}
+        width={300}
+        height={400}
         loading="lazy"
         decoding="async"
         onLoad={(e) => {
